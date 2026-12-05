@@ -3,6 +3,7 @@
 ## Índice
 
 - [Unidades](#unidades)
+- [Catálogo completo de unidades de Midway](midway-unidades.md)
 - [Capacidades](#capacidades)
 - [Reglas comunes](#reglas-comunes)
 - [Escenario Midway](#escenario-midway)
@@ -51,11 +52,6 @@ Todos los portaaviones navegan a **25 nudos** individualmente y empiezan con **1
 | EE. UU. | Hornet | 6 | 8 | 2 |
 | EE. UU. | Yorktown | 6 | 8 | 2 |
 
-### Unidades identificadas para próximas fichas
+### Catálogo de unidades de Midway
 
-| Familia | Unidades del escenario |
-| --- | --- |
-| Cruceros | Tone y Chikuma |
-| Instalaciones | Base aérea de Midway |
-| Grupos aéreos de Japón | Zero, Val, Kate, Kate de exploración, D4Y1-C y Jake |
-| Grupos aéreos de EE. UU. | Wildcat, Buffalo, Dauntless, Dauntless de exploración, Devastator, Catalina, Vindicator, Avenger, Marauder y B-17 |
+Consulta las [26 fichas con siluetas, prestaciones y órdenes](midway-unidades.md).
