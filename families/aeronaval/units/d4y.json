@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "ww2-pacific.d4y",
+  "key": "d4y",
+  "kind": "aircraft",
+  "label": "D4Y1-C",
+  "shortLabel": "D4Y1-C",
+  "role": "Explorador",
+  "silhouette": "assets/midway/d4y.svg",
+  "speed": 155,
+  "sea": 12,
+  "air": 5,
+  "fuel": 225,
+  "service": 28,
+  "capabilities": {
+    "scout": true
+  },
+  "groupRole": "Exploración"
+}

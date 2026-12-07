@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "ww2-pacific.enterprise",
+  "key": "enterprise",
+  "kind": "carrier",
+  "label": "Enterprise",
+  "silhouette": "assets/midway/enterprise.svg",
+  "speed": 25
+}

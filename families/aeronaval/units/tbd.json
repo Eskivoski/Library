@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "ww2-pacific.tbd",
+  "key": "tbd",
+  "kind": "aircraft",
+  "label": "TBD Devastator",
+  "shortLabel": "Devastator",
+  "role": "Torpedero",
+  "silhouette": "assets/midway/tbd.svg",
+  "speed": 105,
+  "sea": 8,
+  "air": 4,
+  "fuel": 180,
+  "service": 45,
+  "capabilities": {
+    "strike": true
+  },
+  "groupRole": "Torpederos"
+}

@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "ww2-pacific.hornet",
+  "key": "hornet",
+  "kind": "carrier",
+  "label": "Hornet",
+  "silhouette": "assets/midway/hornet.svg",
+  "speed": 25
+}

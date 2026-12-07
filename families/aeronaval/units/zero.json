@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "ww2-pacific.zero",
+  "key": "zero",
+  "kind": "aircraft",
+  "label": "A6M2 Zero",
+  "shortLabel": "Zero",
+  "role": "Caza",
+  "silhouette": "assets/midway/zero.svg",
+  "speed": 150,
+  "sea": 8,
+  "air": 5,
+  "fuel": 210,
+  "service": 25,
+  "capabilities": {
+    "fighter": true
+  },
+  "groupRole": "Cazas"
+}

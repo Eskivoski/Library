@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "ww2-pacific.tone",
+  "key": "tone",
+  "kind": "cruiser",
+  "label": "Tone",
+  "silhouette": "assets/midway/tone.svg",
+  "speed": 27
+}

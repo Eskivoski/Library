@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "ww2-pacific.yorktown",
+  "key": "yorktown",
+  "kind": "carrier",
+  "label": "Yorktown",
+  "silhouette": "assets/midway/yorktown.svg",
+  "speed": 25
+}

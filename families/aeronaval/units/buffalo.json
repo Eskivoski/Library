@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "ww2-pacific.buffalo",
+  "key": "buffalo",
+  "kind": "aircraft",
+  "label": "F2A Buffalo",
+  "shortLabel": "Buffalo",
+  "role": "Caza",
+  "silhouette": "assets/midway/buffalo.svg",
+  "speed": 127,
+  "sea": 7,
+  "air": 4,
+  "fuel": 130,
+  "service": 27,
+  "capabilities": {
+    "fighter": true,
+    "shoreCarrierTransfer": true
+  },
+  "groupRole": "Cazas"
+}

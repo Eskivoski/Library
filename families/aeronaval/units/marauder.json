@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "ww2-pacific.marauder",
+  "key": "marauder",
+  "kind": "aircraft",
+  "label": "B-26 Marauder",
+  "shortLabel": "Marauder",
+  "role": "Torpedero",
+  "silhouette": "assets/midway/marauder.svg",
+  "speed": 145,
+  "sea": 8,
+  "air": 5,
+  "fuel": 225,
+  "service": 50,
+  "capabilities": {
+    "strike": true,
+    "carrierOperations": false
+  },
+  "groupRole": "Torpederos"
+}

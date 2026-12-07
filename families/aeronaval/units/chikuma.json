@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "ww2-pacific.chikuma",
+  "key": "chikuma",
+  "kind": "cruiser",
+  "label": "Chikuma",
+  "silhouette": "assets/midway/chikuma.svg",
+  "speed": 27
+}

@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "ww2-pacific.avenger",
+  "key": "avenger",
+  "kind": "aircraft",
+  "label": "TBF Avenger",
+  "shortLabel": "Avenger",
+  "role": "Torpedero",
+  "silhouette": "assets/midway/avenger.svg",
+  "speed": 120,
+  "sea": 8,
+  "air": 4,
+  "fuel": 215,
+  "service": 45,
+  "capabilities": {
+    "strike": true,
+    "shoreCarrierTransfer": true
+  },
+  "groupRole": "Torpederos"
+}

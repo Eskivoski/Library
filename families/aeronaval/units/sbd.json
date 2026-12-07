@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "ww2-pacific.sbd",
+  "key": "sbd",
+  "kind": "aircraft",
+  "label": "SBD Dauntless",
+  "shortLabel": "Dauntless",
+  "role": "Picado",
+  "silhouette": "assets/midway/sbd.svg",
+  "speed": 120,
+  "sea": 8,
+  "air": 4,
+  "fuel": 180,
+  "service": 40,
+  "capabilities": {
+    "strike": true,
+    "land": true,
+    "shoreCarrierTransfer": true
+  },
+  "groupRole": "Bombarderos"
+}

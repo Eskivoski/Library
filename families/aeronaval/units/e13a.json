@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "ww2-pacific.e13a",
+  "key": "e13a",
+  "kind": "aircraft",
+  "label": "E13A Jake",
+  "shortLabel": "Jake",
+  "role": "Hidroavión explorador",
+  "silhouette": "assets/midway/e13a.svg",
+  "speed": 115,
+  "sea": 13,
+  "air": 5,
+  "fuel": 300,
+  "service": 35,
+  "capabilities": {
+    "scout": true,
+    "recovery": "floatplane"
+  },
+  "groupRole": "Exploración"
+}

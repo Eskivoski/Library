@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "id": "ww2-pacific.midway",
+  "key": "midway",
+  "kind": "island",
+  "label": "Midway",
+  "silhouette": "assets/midway/island.svg"
+}

@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "ww2-pacific.pby",
+  "key": "pby",
+  "kind": "aircraft",
+  "label": "PBY Catalina",
+  "shortLabel": "Catalina",
+  "role": "Explorador",
+  "silhouette": "assets/midway/pby.svg",
+  "speed": 105,
+  "sea": 15,
+  "air": 6,
+  "fuel": 360,
+  "service": 35,
+  "capabilities": {
+    "scout": true
+  },
+  "groupRole": "Exploración"
+}

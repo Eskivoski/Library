@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "ww2-pacific.hiryu",
+  "key": "hiryu",
+  "kind": "carrier",
+  "label": "Hiryū",
+  "silhouette": "assets/midway/hiryu.svg",
+  "speed": 25
+}

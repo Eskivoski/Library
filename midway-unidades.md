@@ -2,6 +2,8 @@
 
 Referencia de las fichas: [Midway AI 015, commit 280ebcc](https://github.com/Eskivoski/Midway/blob/280ebcc1a548d8f31bf80442b464652f500baea0/Single%20Player/Midway-AI-015.html). Los valores son los del juego. Las fichas describen la versión para un jugador.
 
+Los modelos que carga Midway IC 004 se mantienen en [las fichas de datos de la familia aeronaval](families/aeronaval/units/).
+
 - [Portaaviones](#portaaviones)
 - [Cruceros](#cruceros)
 - [Base aérea](#base-aérea)

@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "ww2-pacific.vindicator",
+  "key": "vindicator",
+  "kind": "aircraft",
+  "label": "SB2U Vindicator",
+  "shortLabel": "Vindicator",
+  "role": "Picado",
+  "silhouette": "assets/midway/vindicator.svg",
+  "speed": 108,
+  "sea": 7,
+  "air": 4,
+  "fuel": 165,
+  "service": 42,
+  "capabilities": {
+    "strike": true,
+    "shoreCarrierTransfer": true
+  },
+  "groupRole": "Bombarderos"
+}

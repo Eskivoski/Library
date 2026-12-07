@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "ww2-pacific.kaga",
+  "key": "kaga",
+  "kind": "carrier",
+  "label": "Kaga",
+  "silhouette": "assets/midway/kaga.svg",
+  "speed": 25
+}

@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "ww2-pacific.kate",
+  "key": "kate",
+  "kind": "aircraft",
+  "label": "B5N Kate",
+  "shortLabel": "Kate",
+  "role": "Torpedero",
+  "silhouette": "assets/midway/kate.svg",
+  "speed": 115,
+  "sea": 8,
+  "air": 4,
+  "fuel": 210,
+  "service": 45,
+  "capabilities": {
+    "strike": true,
+    "land": true
+  },
+  "groupRole": "Bombardero torpedero"
+}

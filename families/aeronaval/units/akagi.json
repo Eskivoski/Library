@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "ww2-pacific.akagi",
+  "key": "akagi",
+  "kind": "carrier",
+  "label": "Akagi",
+  "silhouette": "assets/midway/akagi.svg",
+  "speed": 25
+}

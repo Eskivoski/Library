@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "ww2-pacific.soryu",
+  "key": "soryu",
+  "kind": "carrier",
+  "label": "Sōryū",
+  "silhouette": "assets/midway/soryu.svg",
+  "speed": 25
+}

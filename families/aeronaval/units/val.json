@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "ww2-pacific.val",
+  "key": "val",
+  "kind": "aircraft",
+  "label": "D3A Val",
+  "shortLabel": "Val",
+  "role": "Picado",
+  "silhouette": "assets/midway/val.svg",
+  "speed": 120,
+  "sea": 8,
+  "air": 4,
+  "fuel": 180,
+  "service": 40,
+  "capabilities": {
+    "strike": true,
+    "land": true
+  },
+  "groupRole": "Bombarderos"
+}

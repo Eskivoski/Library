@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "ww2-pacific.kate-scout",
+  "key": "kateScout",
+  "kind": "aircraft",
+  "label": "B5N Kate",
+  "shortLabel": "Kate",
+  "role": "Explorador",
+  "silhouette": "assets/midway/kate-scout.svg",
+  "speed": 125,
+  "sea": 10,
+  "air": 5,
+  "fuel": 240,
+  "service": 25,
+  "capabilities": {
+    "scout": true,
+    "strike": true,
+    "land": true
+  },
+  "groupRole": "Exploración"
+}
