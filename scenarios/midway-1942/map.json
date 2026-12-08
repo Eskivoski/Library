@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "midway-1942.map",
+  "width": 275,
+  "height": 200,
+  "anchor": { "x": 137.5, "y": 100 },
+  "zones": {
+    "jp": { "axisDegrees": 180, "halfDegrees": 45, "inner": 65, "outer": 115 },
+    "us": { "axisDegrees": 0, "halfDegrees": 45, "inner": 65, "outer": 115 }
+  }
+}
