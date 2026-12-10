@@ -6,7 +6,7 @@
   "label": "B5N Kate",
   "shortLabel": "Kate",
   "role": "Torpedero",
-  "silhouette": "assets/midway/kate.svg",
+  "silhouette": "units/air/silhouettes/kate.svg",
   "speed": 115,
   "sea": 8,
   "air": 4,

@@ -6,7 +6,7 @@
   "label": "B-17 Flying Fortress",
   "shortLabel": "B-17",
   "role": "Bombardeo horizontal",
-  "silhouette": "assets/midway/fortress.svg",
+  "silhouette": "units/air/silhouettes/fortress.svg",
   "speed": 145,
   "sea": 9,
   "air": 5,

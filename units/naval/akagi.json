@@ -4,6 +4,6 @@
   "key": "akagi",
   "kind": "carrier",
   "label": "Akagi",
-  "silhouette": "assets/midway/akagi.svg",
+  "silhouette": "units/naval/silhouettes/akagi.svg",
   "speed": 25
 }

@@ -6,7 +6,7 @@
   "label": "TBF Avenger",
   "shortLabel": "Avenger",
   "role": "Torpedero",
-  "silhouette": "assets/midway/avenger.svg",
+  "silhouette": "units/air/silhouettes/avenger.svg",
   "speed": 120,
   "sea": 8,
   "air": 4,

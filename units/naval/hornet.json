@@ -4,6 +4,6 @@
   "key": "hornet",
   "kind": "carrier",
   "label": "Hornet",
-  "silhouette": "assets/midway/hornet.svg",
+  "silhouette": "units/naval/silhouettes/hornet.svg",
   "speed": 25
 }

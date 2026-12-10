@@ -6,7 +6,7 @@
   "label": "D4Y1-C",
   "shortLabel": "D4Y1-C",
   "role": "Explorador",
-  "silhouette": "assets/midway/d4y.svg",
+  "silhouette": "units/air/silhouettes/d4y.svg",
   "speed": 155,
   "sea": 12,
   "air": 5,

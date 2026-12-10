@@ -11,4 +11,4 @@ Carriers are mobile air bases. They can sail alone or in formation. Their positi
 - Hull and flight deck have separate damage values. A ship can sail with its deck closed. A sinking loses its embarked aircraft. Airborne groups can divert to another suitable base within reach.
 - The owner can see available slots and onboard groups. The opponent can receive an observed estimate of damage and deck status.
 
-The [generic carrier silhouette](../../assets/midway/carrier.svg) is the class symbol. The seven named carriers each have their own silhouette.
+The [generic carrier silhouette](../../units/naval/silhouettes/carrier.svg) is the class symbol. The seven named carriers each have their own silhouette.

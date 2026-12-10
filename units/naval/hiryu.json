@@ -4,6 +4,6 @@
   "key": "hiryu",
   "kind": "carrier",
   "label": "Hiryū",
-  "silhouette": "assets/midway/hiryu.svg",
+  "silhouette": "units/naval/silhouettes/hiryu.svg",
   "speed": 25
 }

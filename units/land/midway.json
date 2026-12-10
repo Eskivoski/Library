@@ -4,5 +4,5 @@
   "key": "midway",
   "kind": "island",
   "label": "Midway",
-  "silhouette": "assets/midway/island.svg"
+  "silhouette": "units/land/silhouettes/island.svg"
 }

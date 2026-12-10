@@ -6,7 +6,7 @@
   "label": "E13A Jake",
   "shortLabel": "Jake",
   "role": "Hidroavión explorador",
-  "silhouette": "assets/midway/e13a.svg",
+  "silhouette": "units/air/silhouettes/e13a.svg",
   "speed": 115,
   "sea": 13,
   "air": 5,

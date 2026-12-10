@@ -6,7 +6,7 @@
   "label": "F2A Buffalo",
   "shortLabel": "Buffalo",
   "role": "Caza",
-  "silhouette": "assets/midway/buffalo.svg",
+  "silhouette": "units/air/silhouettes/buffalo.svg",
   "speed": 127,
   "sea": 7,
   "air": 4,

@@ -6,7 +6,7 @@
   "label": "A6M2 Zero",
   "shortLabel": "Zero",
   "role": "Caza",
-  "silhouette": "assets/midway/zero.svg",
+  "silhouette": "units/air/silhouettes/zero.svg",
   "speed": 150,
   "sea": 8,
   "air": 5,

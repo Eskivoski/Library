@@ -8,24 +8,24 @@ Each carrier sails at 25 knots on its own and starts with 100 hull points and 10
 
 | Side | Carrier | Groups aboard / capacity | Starting air wing |
 | --- | --- | ---: | --- |
-| Japan | [Akagi](../../assets/midway/akagi.svg) | 6 / 8 | 2 Zero, 2 Val, 1 Kate, 1 Kate scout |
-| Japan | [Kaga](../../assets/midway/kaga.svg) | 7 / 9 | 2 Zero, 2 Val, 2 Kate, 1 Kate scout |
-| Japan | [Sōryū](../../assets/midway/soryu.svg) | 6 / 8 | 2 Zero, 2 Val, 1 Kate, 1 D4Y1-C |
-| Japan | [Hiryū](../../assets/midway/hiryu.svg) | 5 / 7 | 2 Zero, 2 Val, 1 Kate |
-| U.S. | [Enterprise](../../assets/midway/enterprise.svg) | 6 / 8 | 2 Wildcat, 2 Dauntless, 1 Dauntless scout, 1 Devastator |
-| U.S. | [Hornet](../../assets/midway/hornet.svg) | 6 / 8 | 2 Wildcat, 2 Dauntless, 1 Dauntless scout, 1 Devastator |
-| U.S. | [Yorktown](../../assets/midway/yorktown.svg) | 6 / 8 | 2 Wildcat, 2 Dauntless, 1 Dauntless scout, 1 Devastator |
+| Japan | [Akagi](../../units/naval/silhouettes/akagi.svg) | 6 / 8 | 2 Zero, 2 Val, 1 Kate, 1 Kate scout |
+| Japan | [Kaga](../../units/naval/silhouettes/kaga.svg) | 7 / 9 | 2 Zero, 2 Val, 2 Kate, 1 Kate scout |
+| Japan | [Sōryū](../../units/naval/silhouettes/soryu.svg) | 6 / 8 | 2 Zero, 2 Val, 1 Kate, 1 D4Y1-C |
+| Japan | [Hiryū](../../units/naval/silhouettes/hiryu.svg) | 5 / 7 | 2 Zero, 2 Val, 1 Kate |
+| U.S. | [Enterprise](../../units/naval/silhouettes/enterprise.svg) | 6 / 8 | 2 Wildcat, 2 Dauntless, 1 Dauntless scout, 1 Devastator |
+| U.S. | [Hornet](../../units/naval/silhouettes/hornet.svg) | 6 / 8 | 2 Wildcat, 2 Dauntless, 1 Dauntless scout, 1 Devastator |
+| U.S. | [Yorktown](../../units/naval/silhouettes/yorktown.svg) | 6 / 8 | 2 Wildcat, 2 Dauntless, 1 Dauntless scout, 1 Devastator |
 
 ## Cruisers
 
 Cruisers sail alone at 27 knots or join formations. Players can plot or cancel routes and follow visible naval contacts within 10 nautical miles. If contact is lost, the ship keeps its last heading until the map edge. Close-range anti-aircraft defense applies automatically within 4 nautical miles. Both cruisers launch and recover Jake floatplanes.
 
-- [Tone](../../assets/midway/tone.svg) starts with two one-aircraft groups. The second group becomes available to launch after 30 simulated minutes.
-- [Chikuma](../../assets/midway/chikuma.svg) starts with one two-aircraft group.
+- [Tone](../../units/naval/silhouettes/tone.svg) starts with two one-aircraft groups. The second group becomes available to launch after 30 simulated minutes.
+- [Chikuma](../../units/naval/silhouettes/chikuma.svg) starts with one two-aircraft group.
 
 ## Airfield
 
-The [Midway airfield](../../assets/midway/island.svg) is a fixed U.S. base with three runways and unlimited group capacity. Each runway needs at least 45 condition points to operate. Facilities damage slows rearming. Flight operations require surviving facilities and at least one operational runway. Aircraft with the appropriate capability can attack the base.
+The [Midway airfield](../../units/land/silhouettes/island.svg) is a fixed U.S. base with three runways and unlimited group capacity. Each runway needs at least 45 condition points to operate. Facilities damage slows rearming. Flight operations require surviving facilities and at least one operational runway. Aircraft with the appropriate capability can attack the base.
 
 ## Aircraft
 
@@ -33,22 +33,22 @@ Speed is in knots. Endurance and nominal rearm time are in simulated minutes. Si
 
 | Role | Model | Deployment | Speed | Endurance | Rearm | Sighting |
 | --- | --- | --- | ---: | ---: | ---: | --- |
-| Fighter | [A6M2 Zero](../../assets/midway/zero.svg) | Japanese carriers | 150 | 210 | 25 | 8 / 5 |
-| Fighter | [F4F Wildcat](../../assets/midway/wildcat.svg) | U.S. carriers and Midway | 135 | 160 | 25 | 8 / 5 |
-| Fighter | [F2A Buffalo](../../assets/midway/buffalo.svg) | Midway | 127 | 130 | 27 | 7 / 4 |
-| Scout | [B5N Kate scout](../../assets/midway/kate-scout.svg) | Akagi and Kaga | 125 | 240 | 25 | 10 / 5 |
-| Scout | [SBD Dauntless scout](../../assets/midway/sbd-scout.svg) | U.S. carriers | 125 | 210 | 25 | 10 / 5 |
-| Scout | [D4Y1-C](../../assets/midway/d4y.svg) | Sōryū | 155 | 225 | 28 | 12 / 5 |
-| Floatplane scout | [E13A Jake](../../assets/midway/e13a.svg) | Tone and Chikuma | 115 | 300 | 35 | 13 / 5 |
-| Scout | [PBY Catalina](../../assets/midway/pby.svg) | Midway, with two groups already airborne | 105 | 360 | 35 | 15 / 6 |
-| Dive bomber | [D3A Val](../../assets/midway/val.svg) | Japanese carriers | 120 | 180 | 40 | 8 / 4 |
-| Dive bomber | [SBD Dauntless](../../assets/midway/sbd.svg) | U.S. carriers and Midway | 120 | 180 | 40 | 8 / 4 |
-| Dive bomber | [SB2U Vindicator](../../assets/midway/vindicator.svg) | Midway | 108 | 165 | 42 | 7 / 4 |
-| Level bomber | [B-17 Flying Fortress](../../assets/midway/fortress.svg) | Midway | 145 | 330 | 55 | 9 / 5 |
-| Torpedo bomber | [B5N Kate](../../assets/midway/kate.svg) | Japanese carriers | 115 | 210 | 45 | 8 / 4 |
-| Torpedo bomber | [TBD Devastator](../../assets/midway/tbd.svg) | U.S. carriers | 105 | 180 | 45 | 8 / 4 |
-| Torpedo bomber | [TBF Avenger](../../assets/midway/avenger.svg) | Midway | 120 | 215 | 45 | 8 / 4 |
-| Torpedo bomber | [B-26 Marauder](../../assets/midway/marauder.svg) | Midway | 145 | 225 | 50 | 8 / 5 |
+| Fighter | [A6M2 Zero](../../units/air/silhouettes/zero.svg) | Japanese carriers | 150 | 210 | 25 | 8 / 5 |
+| Fighter | [F4F Wildcat](../../units/air/silhouettes/wildcat.svg) | U.S. carriers and Midway | 135 | 160 | 25 | 8 / 5 |
+| Fighter | [F2A Buffalo](../../units/air/silhouettes/buffalo.svg) | Midway | 127 | 130 | 27 | 7 / 4 |
+| Scout | [B5N Kate scout](../../units/air/silhouettes/kate-scout.svg) | Akagi and Kaga | 125 | 240 | 25 | 10 / 5 |
+| Scout | [SBD Dauntless scout](../../units/air/silhouettes/sbd-scout.svg) | U.S. carriers | 125 | 210 | 25 | 10 / 5 |
+| Scout | [D4Y1-C](../../units/air/silhouettes/d4y.svg) | Sōryū | 155 | 225 | 28 | 12 / 5 |
+| Floatplane scout | [E13A Jake](../../units/air/silhouettes/e13a.svg) | Tone and Chikuma | 115 | 300 | 35 | 13 / 5 |
+| Scout | [PBY Catalina](../../units/air/silhouettes/pby.svg) | Midway, with two groups already airborne | 105 | 360 | 35 | 15 / 6 |
+| Dive bomber | [D3A Val](../../units/air/silhouettes/val.svg) | Japanese carriers | 120 | 180 | 40 | 8 / 4 |
+| Dive bomber | [SBD Dauntless](../../units/air/silhouettes/sbd.svg) | U.S. carriers and Midway | 120 | 180 | 40 | 8 / 4 |
+| Dive bomber | [SB2U Vindicator](../../units/air/silhouettes/vindicator.svg) | Midway | 108 | 165 | 42 | 7 / 4 |
+| Level bomber | [B-17 Flying Fortress](../../units/air/silhouettes/fortress.svg) | Midway | 145 | 330 | 55 | 9 / 5 |
+| Torpedo bomber | [B5N Kate](../../units/air/silhouettes/kate.svg) | Japanese carriers | 115 | 210 | 45 | 8 / 4 |
+| Torpedo bomber | [TBD Devastator](../../units/air/silhouettes/tbd.svg) | U.S. carriers | 105 | 180 | 45 | 8 / 4 |
+| Torpedo bomber | [TBF Avenger](../../units/air/silhouettes/avenger.svg) | Midway | 120 | 215 | 45 | 8 / 4 |
+| Torpedo bomber | [B-26 Marauder](../../units/air/silhouettes/marauder.svg) | Midway | 145 | 225 | 50 | 8 / 5 |
 
 ### Air orders
 

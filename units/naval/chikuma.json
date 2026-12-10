@@ -4,6 +4,6 @@
   "key": "chikuma",
   "kind": "cruiser",
   "label": "Chikuma",
-  "silhouette": "assets/midway/chikuma.svg",
+  "silhouette": "units/naval/silhouettes/chikuma.svg",
   "speed": 27
 }

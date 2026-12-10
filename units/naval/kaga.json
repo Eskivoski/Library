@@ -4,6 +4,6 @@
   "key": "kaga",
   "kind": "carrier",
   "label": "Kaga",
-  "silhouette": "assets/midway/kaga.svg",
+  "silhouette": "units/naval/silhouettes/kaga.svg",
   "speed": 25
 }

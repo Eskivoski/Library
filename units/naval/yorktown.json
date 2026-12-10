@@ -4,6 +4,6 @@
   "key": "yorktown",
   "kind": "carrier",
   "label": "Yorktown",
-  "silhouette": "assets/midway/yorktown.svg",
+  "silhouette": "units/naval/silhouettes/yorktown.svg",
   "speed": 25
 }

@@ -6,7 +6,7 @@
   "label": "SBD Dauntless",
   "shortLabel": "Dauntless",
   "role": "Picado",
-  "silhouette": "assets/midway/sbd.svg",
+  "silhouette": "units/air/silhouettes/sbd.svg",
   "speed": 120,
   "sea": 8,
   "air": 4,

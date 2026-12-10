@@ -6,7 +6,7 @@
   "label": "SB2U Vindicator",
   "shortLabel": "Vindicator",
   "role": "Picado",
-  "silhouette": "assets/midway/vindicator.svg",
+  "silhouette": "units/air/silhouettes/vindicator.svg",
   "speed": 108,
   "sea": 7,
   "air": 4,

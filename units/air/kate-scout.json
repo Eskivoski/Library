@@ -6,7 +6,7 @@
   "label": "B5N Kate",
   "shortLabel": "Kate",
   "role": "Explorador",
-  "silhouette": "assets/midway/kate-scout.svg",
+  "silhouette": "units/air/silhouettes/kate-scout.svg",
   "speed": 125,
   "sea": 10,
   "air": 5,

@@ -4,6 +4,6 @@
   "key": "soryu",
   "kind": "carrier",
   "label": "Sōryū",
-  "silhouette": "assets/midway/soryu.svg",
+  "silhouette": "units/naval/silhouettes/soryu.svg",
   "speed": 25
 }
