@@ -4,6 +4,6 @@
   "key": "tone",
   "kind": "cruiser",
   "label": "Tone",
-  "silhouette": "assets/midway/tone.svg",
+  "silhouette": "units/naval/silhouettes/tone.svg",
   "speed": 27
 }

@@ -6,7 +6,7 @@
   "label": "PBY Catalina",
   "shortLabel": "Catalina",
   "role": "Explorador",
-  "silhouette": "assets/midway/pby.svg",
+  "silhouette": "units/air/silhouettes/pby.svg",
   "speed": 105,
   "sea": 15,
   "air": 6,

@@ -6,7 +6,7 @@
   "label": "SBD Dauntless",
   "shortLabel": "Dauntless",
   "role": "Explorador",
-  "silhouette": "assets/midway/sbd-scout.svg",
+  "silhouette": "units/air/silhouettes/sbd-scout.svg",
   "speed": 125,
   "sea": 10,
   "air": 5,

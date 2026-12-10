@@ -6,7 +6,7 @@
   "label": "TBD Devastator",
   "shortLabel": "Devastator",
   "role": "Torpedero",
-  "silhouette": "assets/midway/tbd.svg",
+  "silhouette": "units/air/silhouettes/tbd.svg",
   "speed": 105,
   "sea": 8,
   "air": 4,

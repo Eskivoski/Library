@@ -2,9 +2,8 @@
 
 Reusable game content for [Core](https://github.com/Eskivoski/Core), the [scenario repository](https://github.com/Eskivoski/scenarios), and [Website](https://github.com/Eskivoski/Website).
 
-- [Units](units/) — naval, air, land, and common unit definitions.
+- [Units](units/) — naval, air, land, and common unit definitions with their silhouettes.
 - [Scenarios](scenarios/) — scenario catalogue and scenario-specific reference material.
-- [Artwork](assets/) — silhouettes referenced by unit definitions.
 
 ## Aircraft transfer and recovery
 
