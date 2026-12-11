@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "defaults": {
+    "us-navy-air": "us-naval-air",
+    "us-marine-air": "us-naval-air",
+    "us-army-air": "us-army-air",
+    "jp-navy-air": "jp-naval-air",
+    "us-navy-surface": "us-surface",
+    "jp-navy-surface": "jp-surface",
+    "us-installation": "us-surface"
+  },
+  "profiles": {
+    "us-naval-air": { "face": "#123353", "ink": "#fffaf0" },
+    "jp-naval-air": { "face": "#872e21", "ink": "#ffe5ba" },
+    "us-army-air": { "face": "#48532c", "ink": "#fffaf0" },
+    "us-surface": { "face": "#fffaf0", "ink": "#123353" },
+    "jp-surface": { "face": "#ffe5ba", "ink": "#872e21" }
+  }
+}
