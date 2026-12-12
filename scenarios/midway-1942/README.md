@@ -21,17 +21,58 @@ The outlines are the original illustrative design from that prototype. Coordinat
 offsets in nautical miles, positive east and south. They do not establish a surveyed or historical
 coastline. The standalone preview and its check points are independent of the runtime.
 
-Integrate Core's M04 loader and renderer first. This map alone changes the room fingerprint.
-Keep the complete [previous Library](https://github.com/Eskivoski/Library/tree/e908087c1b9ee622bcddb69b2dbc612216d1e383)
-for existing Midway and IC 004 rooms. This example private `SCENARIO_CATALOG_FILE` assumes
-sibling Library roots relative to the file. Retain any other required releases as well.
+[Core #20](https://github.com/Eskivoski/Core/pull/20) merged in
+[3ad9397](https://github.com/Eskivoski/Core/commit/3ad939766a3c0c68a44a083bc8a3c0f798f633c3).
+With [19e78ee](https://github.com/Eskivoski/Core/commit/19e78ee7306f1f8edf53e8c02a25c0520f4de9d9),
+the browser preserves the B01 grid, name and zoomed atoll in play and replay for
+the two Midway fingerprints below that predate chart descriptors. Other maps
+without a chart use the common frame. A validated descriptor takes precedence.
+
+### Before activation
+
+The browser fallback does not restore missing scenario data. Inventory saved
+room fingerprints and unversioned IC 004 rooms. Back up the saves and private
+catalog. Stage complete, separate Library roots, including units and artwork.
+Keep e908087 for existing rooms and IC 004, and db385da for rooms with its
+fingerprint. Retain any other revisions still in use.
+
+| Library | SHA-256 T03 |
+|---|---|
+| [e908087](https://github.com/Eskivoski/Library/tree/e908087c1b9ee622bcddb69b2dbc612216d1e383) | `f803bcc05c2db6a54c3f75b8db08931e40d857d123da1225719dcc59143b43fd` |
+| [db385da](https://github.com/Eskivoski/Library/tree/db385dacc897f311608f9561144e351da6751307) | `cb01841b472b6908579da6bb2a624e66c9fc088a57b21b8ca01beddbc7c0cc31` |
+| M04 | `b13c4b3ee5d8a04b2936358969e1522d3e66ef6edf18ccc82bfa1110e7dad4de` |
+
+Verify that the target Core release includes #20. Check that the service can
+read each root and load its exact fingerprint. In the private `SCENARIO_CATALOG_FILE`,
+preserve all other entries and required archives. Paths below are relative to
+the catalog. Each listed root must exist. New rooms use the active root.
+Versioned rooms require an exact match. IC 004 uses the first compatible root,
+e908087 in both examples.
 
 ```json
 [
   { "id": "midway-1942", "launchBase": "./", "libraryDir": "Library-M04",
-    "previousLibraries": ["Library-e908087"] }
+    "previousLibraries": ["Library-e908087", "Library-db385da"] }
 ]
 ```
 
-Verify recovery with Core's `tests/map-revisions.cjs` before activation. For rollback, exchange
-the current and previous paths and keep both roots available while either revision has saves.
+Before activating, record the verified paths and fingerprints and rehearse
+creation, re-entry, IC 004 recovery, replay and rollback with test saves.
+Run [Core's revision tests](https://github.com/Eskivoski/Core/blob/3ad939766a3c0c68a44a083bc8a3c0f798f633c3/tests/map-revisions.cjs)
+with e908087 as `LIBRARY_DIR` and this release as `M04_LIBRARY_DIR`.
+If a required definition is absent, the authorized participant gets HTTP 409
+and the save stays intact. Restore the matching root and reload the catalog
+by restarting Core. Never edit the saved fingerprint.
+
+### Rollback
+
+Return new rooms to e908087. Keep M04 for rooms created after activation
+and db385da for its existing rooms. Restart Core with the restored catalog
+and verify creation, re-entry and replay for all retained fingerprints.
+
+```json
+[
+  { "id": "midway-1942", "launchBase": "./", "libraryDir": "Library-e908087",
+    "previousLibraries": ["Library-M04", "Library-db385da"] }
+]
+```
