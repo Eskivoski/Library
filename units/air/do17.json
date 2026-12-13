@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "ww2-europe.do17",
+  "key": "do17",
+  "kind": "aircraft",
+  "label": "Do 17",
+  "silhouette": "units/air/silhouettes/do17.svg",
+  "capabilities": ["commit"]
+}

@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "battle-of-britain-1940.deployment",
+  "aircraft": [
+    {
+      "id": "raf-504",
+      "typeId": "ww2-europe.hurricane",
+      "side": "raf",
+      "base": "hendon",
+      "historical": { "affiliation": "gb-raf", "designation": "504 Sqn" }
+    },
+    {
+      "id": "lw-kg76",
+      "typeId": "ww2-europe.do17",
+      "side": "lw",
+      "base": "calais",
+      "historical": { "affiliation": "de-luftwaffe", "designation": "KG 76" }
+    }
+  ]
+}

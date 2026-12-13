@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "battle-of-britain-1940.map",
+  "bases": [
+    { "id": "hendon", "label": "Hendon", "side": "raf", "lat": 51.60, "lon": -0.24 },
+    { "id": "calais", "label": "Calais", "side": "lw", "lat": 50.95, "lon": 1.86 }
+  ],
+  "sectors": [
+    { "id": "london", "label": "London", "lat": 51.51, "lon": -0.13 },
+    { "id": "kent", "label": "Kent", "lat": 51.27, "lon": 0.52 }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "ww2-europe.hurricane",
+  "key": "hurricane",
+  "kind": "aircraft",
+  "label": "Hurricane",
+  "silhouette": "units/air/silhouettes/hurricane.svg",
+  "capabilities": ["commit"]
+}
