@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "battle-of-britain-1940",
+  "version": 1,
+  "ruleset": "air.sector",
+  "rulesVersion": 1,
+  "modes": ["local"],
+  "map": { "id": "battle-of-britain-1940.map", "file": "map.json" },
+  "objectives": { "id": "battle-of-britain-1940.objectives", "file": "objectives.json" },
+  "deployment": { "id": "battle-of-britain-1940.deployment", "file": "deployment/units.json" },
+  "balance": { "id": "battle-of-britain-1940.balance", "file": "deployment/balance.json" }
+}

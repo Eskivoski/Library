@@ -1,6 +1,8 @@
 {
   "schemaVersion": 1,
   "defaults": {
+    "gb-raf": "raf-blue",
+    "de-luftwaffe": "luftwaffe-sand",
     "us-navy-air": "us-naval-air",
     "us-marine-air": "us-naval-air",
     "us-army-air": "us-army-air",
@@ -10,6 +12,8 @@
     "us-installation": "us-surface"
   },
   "profiles": {
+    "raf-blue": { "face": "#183e5b", "ink": "#fff9e8" },
+    "luftwaffe-sand": { "face": "#f0d39a", "ink": "#272126" },
     "us-naval-air": { "face": "#123353", "ink": "#fffaf0" },
     "jp-naval-air": { "face": "#872e21", "ink": "#ffe5ba" },
     "us-army-air": { "face": "#48532c", "ink": "#fffaf0" },
