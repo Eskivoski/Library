@@ -18,8 +18,10 @@ One counter stands for participants from each named formation. A squadron and a 
 The [RAF Museum's account of the day](https://www.rafmuseum.org.uk/documents/podcasts/transcripts/15_Sept_Podcast.pdf) distinguishes the two raids and places the first in the Kent coast and London area. Devitt also describes Hendon and the Pas de Calais. The [map](map.json) uses rounded geographic anchors in decimal degrees, north and east positive.
 
 - **Hendon** represents the squadron's documented home at the time.
-- **Calais** is a board marker for the French side of the Channel. The schema calls this a base. No claim is made that KG 76 was stationed in Calais.
+- **[Calais](https://www.insee.fr/fr/metadonnees/geographie/commune/62193-calais)** is a board marker for the French side of the Channel. The schema calls this a base. No claim is made that KG 76 was stationed in Calais.
 - **London** and **Kent** are two selectable areas anchored near central London and Maidstone respectively. They are game choices rather than historical sector boundaries. The points do not trace a flight or reproduce a wartime chart.
+
+The [Imperial War Museums guide to Duxford](https://www.iwm.org.uk/sites/default/files/files/2020-09/OPS_BLOCK_Largeprint.pdf) describes the map table and blocks used by staff in 1940. This is the period reference for representing groups as pieces on a map. The four anchors are editorial approximations. No chart artwork, geographic boundaries or museum illustrations are included.
 
 ## Playing the proposal
 
