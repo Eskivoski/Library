@@ -29,27 +29,26 @@ session-timing example and supplies no fallback value.
 with no clock equivalent. The scenario owner must supply a real-time estimate
 before the scenario can meet this contract.
 
-## Proposed map representation contract
+## Map representation
 
-A scenario can declare an optional `mapRepresentation` block in its
-manifest. Version 1 of the block uses the nine discrete map zoom levels,
-numbered from 1 to 9, independently of the manifest schema version.
+A scenario can declare `map-representation.json` next to its manifest. The
+file uses `schemaVersion: 1` and a `scenarioId` matching the scenario manifest.
 
 - `families` maps each family ID to its zoom ranges. Core supplies the family
-  ID. The block contains no unit classifications or role assignments.
+  ID for each rendered unit. Family IDs use lowercase letters, digits and
+  optional hyphen or dot separators.
 - Each range contains integer `from` and `through` endpoints, both inclusive,
   and a `mode` of `icon` or `counter`. A full-family rule spans 1 through 9.
-- Core rejects unsupported block versions, invalid endpoints or modes, and
-  overlapping ranges within a family. Different families may use the same
-  ranges. Unspecified families and levels in an explicit block inherit the
-  shared `icon` default. An explicit `counter` range enables air counters.
-- An absent block is valid. For existing scenarios, Core keeps the legacy
-  adapter presentation when opening definitions without the block. New
-  adapters can inherit the shared `icon` default without declaring ranges.
+- Core rejects unsupported versions, mismatched scenario IDs, invalid ranges,
+  and overlaps within each family. Different families may use the same levels.
+- With a file present, uncovered levels and families use icons. Air counters
+  require an explicit range. Without the file, the adapter's existing map
+  presentation applies.
 
 ```json
 {
   "schemaVersion": 1,
+  "scenarioId": "example-scenario",
   "families": {
     "naval": [
       { "from": 1, "through": 5, "mode": "icon" },
@@ -60,20 +59,12 @@ numbered from 1 to 9, independently of the manifest schema version.
 }
 ```
 
-[Midway's proposed revision](midway-1942/scenario.json) uses naval counters
-and air icons at all nine levels. The map setting does not affect the
-information panel. Visual profiles keep the counter appearance. Icon and
-counter sizes are independent rendering settings outside this block.
+[Midway](midway-1942/map-representation.json) uses naval counters and air
+icons at all nine levels. Fixed installations keep their own map symbols.
+Contact markers with limited intelligence keep their existing presentation.
 
-### Compatibility and open decisions
-
-Core currently reads the manifest and fingerprints the new block, but does
-not validate or apply the presentation rules yet. Keep the prior Midway
-definition available in the catalog under `previousLibraries` to open its
-saved rooms and replays. The candidate increases the scenario version and
-requires no change to the save or history format.
-
-Before adopting this proposal, confirm the field names, shared fallback and
-family IDs with Core. Confirm the treatment of fixed installations when the
-rendering adapter maps existing markers to families. Core owns validation,
-configuration delivery and rendering in play and replay.
+The file controls map presentation in play and replay. Visual profiles
+supply counter appearance. Roles, the information panel, and the two sizing
+percentages are independent of these settings. The file is outside the
+simulation fingerprint and applies to saved games with the same definition
+as well as new games.
