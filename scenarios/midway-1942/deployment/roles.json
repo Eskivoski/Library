@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "scenarioId": "midway-1942",
+  "instanceOverrides": {
+    "akagi-katescout-1": { "primaryRole": "reconnaissance" },
+    "kaga-katescout-1": { "primaryRole": "reconnaissance" }
+  }
+}
