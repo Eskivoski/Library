@@ -3,6 +3,7 @@
   "id": "ww2-pacific.tone",
   "key": "tone",
   "kind": "cruiser",
+  "visualPriorityCategory": "heavy-cruiser",
   "label": "Tone",
   "silhouette": "units/naval/silhouettes/tone.svg",
   "speed": 27

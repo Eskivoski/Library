@@ -3,6 +3,7 @@
   "id": "ww2-pacific.soryu",
   "key": "soryu",
   "kind": "carrier",
+  "visualPriorityCategory": "carrier",
   "label": "Sōryū",
   "silhouette": "units/naval/silhouettes/soryu.svg",
   "speed": 25

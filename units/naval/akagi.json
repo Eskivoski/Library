@@ -3,6 +3,7 @@
   "id": "ww2-pacific.akagi",
   "key": "akagi",
   "kind": "carrier",
+  "visualPriorityCategory": "carrier",
   "label": "Akagi",
   "silhouette": "units/naval/silhouettes/akagi.svg",
   "speed": 25

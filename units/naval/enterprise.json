@@ -3,6 +3,7 @@
   "id": "ww2-pacific.enterprise",
   "key": "enterprise",
   "kind": "carrier",
+  "visualPriorityCategory": "carrier",
   "label": "Enterprise",
   "silhouette": "units/naval/silhouettes/enterprise.svg",
   "speed": 25
