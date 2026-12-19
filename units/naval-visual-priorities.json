@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "order": [
+    "carrier",
+    "battleship-or-battlecruiser",
+    "heavy-cruiser",
+    "light-cruiser",
+    "destroyer",
+    "escort",
+    "transport-or-auxiliary"
+  ],
+  "models": {
+    "ww2-pacific.akagi": "carrier",
+    "ww2-pacific.chikuma": "heavy-cruiser",
+    "ww2-pacific.enterprise": "carrier",
+    "ww2-pacific.hiryu": "carrier",
+    "ww2-pacific.hornet": "carrier",
+    "ww2-pacific.kaga": "carrier",
+    "ww2-pacific.soryu": "carrier",
+    "ww2-pacific.tone": "heavy-cruiser",
+    "ww2-pacific.yorktown": "carrier"
+  }
+}
