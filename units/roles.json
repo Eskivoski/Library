@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "families": {
+    "air": ["dive-bomber", "fighter", "heavy-bomber", "medium-bomber", "patrol-seaplane", "reconnaissance", "torpedo-bomber"],
+    "naval": ["carrier", "cruiser"],
+    "land": ["island"]
+  },
+  "models": {
+    "ww2-europe.do17": { "family": "air", "roles": ["medium-bomber"], "primaryRole": "medium-bomber" },
+    "ww2-europe.hurricane": { "family": "air", "roles": ["fighter"], "primaryRole": "fighter" },
+    "ww2-pacific.akagi": { "family": "naval", "roles": ["carrier"], "primaryRole": "carrier" },
+    "ww2-pacific.avenger": { "family": "air", "roles": ["torpedo-bomber"], "primaryRole": "torpedo-bomber" },
+    "ww2-pacific.buffalo": { "family": "air", "roles": ["fighter"], "primaryRole": "fighter" },
+    "ww2-pacific.chikuma": { "family": "naval", "roles": ["cruiser"], "primaryRole": "cruiser" },
+    "ww2-pacific.d4y": { "family": "air", "roles": ["reconnaissance"], "primaryRole": "reconnaissance" },
+    "ww2-pacific.e13a": { "family": "air", "roles": ["reconnaissance", "patrol-seaplane"], "primaryRole": "reconnaissance" },
+    "ww2-pacific.enterprise": { "family": "naval", "roles": ["carrier"], "primaryRole": "carrier" },
+    "ww2-pacific.fortress": { "family": "air", "roles": ["heavy-bomber"], "primaryRole": "heavy-bomber" },
+    "ww2-pacific.hiryu": { "family": "naval", "roles": ["carrier"], "primaryRole": "carrier" },
+    "ww2-pacific.hornet": { "family": "naval", "roles": ["carrier"], "primaryRole": "carrier" },
+    "ww2-pacific.kaga": { "family": "naval", "roles": ["carrier"], "primaryRole": "carrier" },
+    "ww2-pacific.kate": { "family": "air", "roles": ["torpedo-bomber", "reconnaissance"], "primaryRole": "torpedo-bomber" },
+    "ww2-pacific.marauder": { "family": "air", "roles": ["torpedo-bomber", "medium-bomber"], "primaryRole": "torpedo-bomber" },
+    "ww2-pacific.midway": { "family": "land", "roles": ["island"], "primaryRole": "island" },
+    "ww2-pacific.pby": { "family": "air", "roles": ["patrol-seaplane", "reconnaissance"], "primaryRole": "patrol-seaplane" },
+    "ww2-pacific.sbd": { "family": "air", "roles": ["dive-bomber"], "primaryRole": "dive-bomber" },
+    "ww2-pacific.sbd-scout": { "family": "air", "roles": ["reconnaissance", "dive-bomber"], "primaryRole": "reconnaissance" },
+    "ww2-pacific.soryu": { "family": "naval", "roles": ["carrier"], "primaryRole": "carrier" },
+    "ww2-pacific.tbd": { "family": "air", "roles": ["torpedo-bomber"], "primaryRole": "torpedo-bomber" },
+    "ww2-pacific.tone": { "family": "naval", "roles": ["cruiser"], "primaryRole": "cruiser" },
+    "ww2-pacific.val": { "family": "air", "roles": ["dive-bomber"], "primaryRole": "dive-bomber" },
+    "ww2-pacific.vindicator": { "family": "air", "roles": ["dive-bomber"], "primaryRole": "dive-bomber" },
+    "ww2-pacific.wildcat": { "family": "air", "roles": ["fighter"], "primaryRole": "fighter" },
+    "ww2-pacific.yorktown": { "family": "naval", "roles": ["carrier"], "primaryRole": "carrier" },
+    "ww2-pacific.zero": { "family": "air", "roles": ["fighter"], "primaryRole": "fighter" }
+  },
+  "modelAliases": {
+    "ww2-pacific.kate-scout": "ww2-pacific.kate"
+  }
+}

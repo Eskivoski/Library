@@ -14,3 +14,13 @@ Each category keeps its artwork in `silhouettes/`. Deployments in `scenarios/` s
 [`visual-profiles.json`](visual-profiles.json) defines reusable counter colors. It is a separate catalog at the root of `units/`. Each historical affiliation selects a default profile. A scenario entry may override that default with an explicit `historical.profileId`. A profile supplies the face and ink colors. The silhouette still comes from the entry's unit type.
 
 An entry's optional `historical` object records its `affiliation`, short `designation` and, for surface units with a documented formation, `formation`. These fields describe the entry at deployment. The game supplies a flight's current assignment and preserves its origin separately. Each entry keeps its existing scenario and type IDs and its own instance ID even when several entries use the same designation or profile.
+
+## Unit classification
+
+[`roles.json`](roles.json) records classification by stable unit ID. Each model declares a `family`, its customary `roles`, and one `primaryRole`. The catalog's `families` map lists the valid role IDs for each family. A runtime profile can refer directly to the classification of an existing model through `modelAliases`. For example, the B5N Kate scout profile shares the B5N Kate classification and keeps its own unit ID and capabilities.
+
+A scenario may add a `deployment/roles.json` beside `deployment/units.json`. Its `scenarioId` identifies the scenario. Optional `modelOverrides` are keyed by canonical model ID. Optional `instanceOverrides` are keyed by deployment entry ID. Resolve the legacy `typeId` to a catalog model, then apply the model override followed by the instance override. An override may replace the role list or set the primary role. Omitted fields inherit independently. The family always comes from the catalog. At each layer, the role list must contain unique IDs from that family and include its primary role.
+
+Consumers derive the subfamily from the effective primary role. In Midway, `akagi-kate-1` inherits `torpedo-bomber` and `akagi-katescout-1` uses its own `reconnaissance` override. The Kaga scout has an independent override. Orders and missions leave these assignments unchanged. Gameplay rules continue to use capabilities.
+
+Both role files use schema version 1. When a scenario has no role file, use catalog defaults. An older Library without a role catalog has no structured classification. The current Core scenario loader continues to read the existing unit and deployment files. The role files are available for consumers that opt into this contract.
