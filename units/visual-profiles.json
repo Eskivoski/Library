@@ -11,15 +11,6 @@
     "jp-navy-surface": "jp-surface",
     "us-installation": "us-surface"
   },
-  "navalPriorityOrder": [
-    "carrier",
-    "battleship-or-battlecruiser",
-    "heavy-cruiser",
-    "light-cruiser",
-    "destroyer",
-    "escort",
-    "transport-or-auxiliary"
-  ],
   "profiles": {
     "raf-blue": { "face": "#183e5b", "ink": "#fff9e8" },
     "luftwaffe-sand": { "face": "#f0d39a", "ink": "#272126" },

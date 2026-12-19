@@ -3,7 +3,6 @@
   "id": "ww2-pacific.yorktown",
   "key": "yorktown",
   "kind": "carrier",
-  "visualPriorityCategory": "carrier",
   "label": "Yorktown",
   "silhouette": "units/naval/silhouettes/yorktown.svg",
   "speed": 25

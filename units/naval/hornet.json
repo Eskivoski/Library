@@ -3,7 +3,6 @@
   "id": "ww2-pacific.hornet",
   "key": "hornet",
   "kind": "carrier",
-  "visualPriorityCategory": "carrier",
   "label": "Hornet",
   "silhouette": "units/naval/silhouettes/hornet.svg",
   "speed": 25

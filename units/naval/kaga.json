@@ -3,7 +3,6 @@
   "id": "ww2-pacific.kaga",
   "key": "kaga",
   "kind": "carrier",
-  "visualPriorityCategory": "carrier",
   "label": "Kaga",
   "silhouette": "units/naval/silhouettes/kaga.svg",
   "speed": 25
