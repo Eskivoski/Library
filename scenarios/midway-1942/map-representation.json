@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "scenarioId": "midway-1942",
+  "families": {
+    "air": [{ "from": 1, "through": 9, "mode": "icon" }],
+    "naval": [{ "from": 1, "through": 9, "mode": "counter" }],
+    "land": [{ "from": 1, "through": 9, "mode": "icon" }]
+  }
+}

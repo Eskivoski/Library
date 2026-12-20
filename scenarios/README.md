@@ -28,3 +28,43 @@ session-timing example and supplies no fallback value.
 [Battle of Britain 1940](battle-of-britain-1940/#playing-the-proposal) has a round limit
 with no clock equivalent. The scenario owner must supply a real-time estimate
 before the scenario can meet this contract.
+
+## Map representation
+
+A scenario can declare `map-representation.json` next to its manifest. The
+file uses `schemaVersion: 1` and a `scenarioId` matching the scenario manifest.
+
+- `families` maps each family ID to its zoom ranges. Core supplies the family
+  ID for each rendered unit. Family IDs use lowercase letters, digits and
+  optional hyphen or dot separators.
+- Each range contains integer `from` and `through` endpoints, both inclusive,
+  and a `mode` of `icon` or `counter`. A full-family rule spans 1 through 9.
+- Core rejects unsupported versions, mismatched scenario IDs, invalid ranges,
+  and overlaps within each family. Different families may use the same levels.
+- With a file present, uncovered levels and families use icons. Air counters
+  require an explicit range. Without the file, the adapter's existing map
+  presentation applies.
+
+```json
+{
+  "schemaVersion": 1,
+  "scenarioId": "example-scenario",
+  "families": {
+    "naval": [
+      { "from": 1, "through": 5, "mode": "icon" },
+      { "from": 6, "through": 9, "mode": "counter" }
+    ],
+    "land": [{ "from": 1, "through": 9, "mode": "counter" }]
+  }
+}
+```
+
+[Midway](midway-1942/map-representation.json) uses naval counters and air
+icons at all nine levels. Fixed installations keep their own map symbols.
+Contact markers with limited intelligence keep their existing presentation.
+
+The file controls map presentation in play and replay. Visual profiles
+supply counter appearance. Roles, the information panel, and the two sizing
+percentages are independent of these settings. The file is outside the
+simulation fingerprint and applies to saved games with the same definition
+as well as new games.
