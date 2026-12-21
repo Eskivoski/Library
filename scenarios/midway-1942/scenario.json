@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "midway-1942",
-  "version": 1,
+  "version": 2,
   "ruleset": "aeronaval.midway",
   "rulesVersion": 1,
   "modes": ["demo", "ai", "pvp"],
