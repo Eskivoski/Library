@@ -34,6 +34,14 @@ Stage this release as a complete Library root for Midway. Retain the
 plus any other distinct definitions still in use. Verify all required
 definitions in the private scenario catalog before switching its active root.
 
+## Draft v17 missions (scenario version 4)
+
+Scenario version 4 selects rules version 3. It keeps the version 3 flight
+model and deployment. The balance adds ten minutes of fighter ammunition
+and a 0.60 expected-loss factor and cap for the Zero against the Catalina.
+Stage the complete Library root alongside the matching Core release.
+Keep the `18dd66db` Library root in the catalog for scenario version 3 rooms.
+
 ## Chart and release order
 
 `map.json` is the game source for the chart. The projection places the approximate geographic
