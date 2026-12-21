@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "midway-1942",
-  "version": 2,
+  "version": 3,
   "ruleset": "aeronaval.midway",
-  "rulesVersion": 1,
+  "rulesVersion": 2,
   "modes": ["demo", "ai", "pvp"],
   "map": { "id": "midway-1942.map", "file": "map.json" },
   "objectives": { "id": "midway-1942.objectives", "file": "objectives.json" },
