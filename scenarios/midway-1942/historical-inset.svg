@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360">
+  <title>Midway Atoll schematic</title>
+  <rect width="480" height="360" fill="#e1f1f8"/>
+  <polygon fill="#d6e8df" stroke="#375858" stroke-width="1.5" points="116,144 132,100 168,68 232,56 292,68 340,96 364,144 372,200 352,252 308,276 256,272 192,268 136,244 116,204"/>
+  <polygon fill="#c2dfe8" stroke="#365b5c" stroke-width="1.5" points="134,152 148,112 184,84 232,74 286,84 328,110 350,152 354,198 334,246 300,258 256,248 204,254 150,232 132,192"/>
+  <polygon fill="#d6ddb0" stroke="#425645" stroke-width="1.5" points="176,206 193.2,202.8 206,210.8 207.2,226 196,245.2 180.8,240 172.4,224.8"/>
+  <polygon fill="#d6ddb0" stroke="#425645" stroke-width="1.5" points="260.8,239.2 277.6,222.4 295.2,227.6 291.2,246.4 276,251.2"/>
+  <g fill="#102d38" font-family="system-ui, sans-serif" font-size="21">
+    <path d="M25 67 V32 M17 42 L25 32 L33 42" fill="none" stroke="#102d38" stroke-width="2"/>
+    <text x="42" y="46">N</text>
+    <circle cx="217.65" cy="248.04" r="3.5"/>
+    <text x="224.65" y="266.04">A</text>
+    <circle cx="367.03" cy="248.01" r="3.5"/>
+    <text x="374.03" y="266.01">B</text>
+    <path id="scale" d="M24 326 V334 H104 V326" fill="none" stroke="#102d38" stroke-width="2"/>
+    <text x="24" y="318">2 NM</text>
+  </g>
+</svg>
