@@ -1,6 +1,6 @@
 # Midway 1942 · Edition 1 (M42-E01)
 
-[Master 5.5](https://github.com/Eskivoski/Core/tree/main/docs/master) · [Pinned documentation](https://github.com/Eskivoski/Core/tree/master-v5.5/docs/master) · [Playtest](https://github.com/Eskivoski/Core/blob/main/docs/master/PLAYTEST.md)
+[Master 5.6](https://github.com/Eskivoski/Core/tree/main/docs/master) · [Pinned documentation](https://github.com/Eskivoski/Core/tree/master-v5.6/docs/master) · [Playtest](https://github.com/Eskivoski/Core/blob/main/docs/master/PLAYTEST.md)
 
 The active definition for [Core](https://github.com/Eskivoski/Core) is scenario version 4 with rules version 3. It combines the original pilot data with the reviewed deployment, flight and mission changes from [Draft v17](Midway-Draft-v.17.html). `scenario.json` identifies the scenario and its ruleset, supported modes, map, objectives, deployment and balance.
 
