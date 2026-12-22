@@ -11,3 +11,29 @@ The coastline, reef and lagoon are illustrative. The overview enlarges the atoll
 - The [USS Enterprise action report of June 8, 1942](https://www.history.navy.mil/content/history/nhhc/research/archives/digital-exhibits-highlights/action-reports/wwii-battle-of-midway/uss-enterprise-action-report.html) lists a track chart as an attachment. The sheet used during the battle remains unidentified.
 
 The prototype contains no reproduced archival imagery.
+
+## Optional historical inset
+
+[The inset](../historical-inset.svg) uses the Library's existing schematic
+outlines at a fixed 12 × 9 nautical mile extent centred at the map anchor.
+North is up at the anchor. Sand Island is west of Eastern Island, and both
+are south of the lagoon. The 480 × 360 view box uses 40 units per nautical
+mile in each direction. The scale bar spans 80 units. Markers A and B use
+the 1959 boundary coordinates above, projected to (136.94132, 101.70112)
+and (140.67567, 101.70036) nautical miles in the operational plane. Their
+unknown historical datum precludes using them to calibrate the coastline.
+
+Chart 4188 was first published in 1943, after the Battle of Midway on
+June 3–7, 1942. The [federal chart catalogue](https://guides.loc.gov/ld.php?content_id=81065270#page=78)
+lists it at 1:32,500. The [NOAA commemorative publication](https://nauticalcharts.noaa.gov/updates/new-commemorative-chart-marks-the-battle-of-midways-75th-anniversary/)
+identifies that edition as its background. The image combines the chart
+with photographs and credits. NOAA describes the [official collection's
+charts](https://www.fisheries.noaa.gov/inport/item/39977) as public domain.
+The independent 1943 sheet, its projection, datum and fit to geographic
+control points were not verified. The inset reproduces only the project
+schematic. NOAA's publication is linked for historical context.
+
+The scenario enables the inset with [historical-inset.json](../historical-inset.json)
+and the adjacent SVG. Its scale applies to the illustration's game
+coordinates. The full operational grid remains the source for the 50
+nautical mile measurement.
