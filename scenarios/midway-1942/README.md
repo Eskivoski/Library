@@ -1,6 +1,6 @@
-# Midway 1942
+# Midway 1942 · Edition 1 (M42-E01)
 
-This scenario supplies the data for the IC 004 pilot in [Core](https://github.com/Eskivoski/Core). `scenario.json` identifies the scenario and its ruleset, supported modes, map, objectives, deployment and balance. The deployment and balance were imported from the server included in the Midway ZIP at [revision af72f4a](https://github.com/Eskivoski/scenarios/tree/af72f4a953b284ba62aefb8256557878aa8bd0e6/midway-1942).
+The active definition for [Core](https://github.com/Eskivoski/Core) is scenario version 4 with rules version 3. It combines the original [pilot data](https://github.com/Eskivoski/scenarios/tree/af72f4a953b284ba62aefb8256557878aa8bd0e6/midway-1942) with the reviewed deployment, flight and mission changes from [Draft v17](Midway-Draft-v.17.html). `scenario.json` identifies the scenario and its ruleset, supported modes, map, objectives, deployment and balance.
 
 - `map.json` contains map dimensions, its anchor, the deployment zones and the optional public chart.
 - `objectives.json` declares the time limits and airfield victory target.
@@ -42,7 +42,9 @@ and a 0.60 expected-loss factor and cap for the Zero against the Catalina.
 Stage the complete Library root alongside the matching Core release.
 Keep the `18dd66db` Library root in the catalog for scenario version 3 rooms.
 
-## Chart and release order
+## Chart and historical release order
+
+The activation and rollback examples below document the original chart release. For Edition 1, use the version 4 root and retain the exact roots for any earlier rooms still in use.
 
 `map.json` is the game source for the chart. The projection places the approximate geographic
 centre documented in the [research prototype](cartography/README.md) at the existing plane anchor.
