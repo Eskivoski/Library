@@ -110,9 +110,13 @@
     }
   },
   "airCombat": {
+    "fighterAmmoMinutes": 10,
     "scoutInterceptionFactor": 0.3,
+    "scoutLossCaps": {
+      "zero": { "pby": 0.6 }
+    },
     "scoutMatchups": {
-      "zero": { "pby": 0.5 }
+      "zero": { "pby": 0.6 }
     }
   }
 }

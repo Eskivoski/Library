@@ -13,6 +13,35 @@ For maintenance, distinguish a **type ID** such as `ww2-pacific.e13a`, a **runti
 
 [Offline cartography prototype](cartography/README.md)
 
+## Draft v17 deployment and flight (scenario version 3)
+
+The full AI and PvP roster contains 57 air groups and 558 aircraft. Scenario,
+deployment, type and instance IDs are stable. Scenario version 3 selects
+rules version 2 for Draft v17 cruise, maximum power and flight levels.
+Demo counts and the opening setup for the two Catalina patrols and Tone's
+second scout are carried over from version 1.
+
+Each air group records the Draft v17 roster name in `draftName`. Its
+`designation` preserves the draft's labels, including in-game abbreviations
+such as Akagi AVF. The optional `section` is the numbered subdivision in the
+draft, and the optional `qualifier` is the draft's detachment marker.
+The existing `historical` fields continue to supply counter labels.
+Core loads the roster names as deployment data.
+
+Stage this release as a complete Library root for Midway. Retain the
+`fbe7ebab` root for version 2 (Draft v17 roster with rules version 1), the
+`8d3f8dc0` root for version 1 saves and `db385da` for unversioned IC 004 saves,
+plus any other distinct definitions still in use. Verify all required
+definitions in the private scenario catalog before switching its active root.
+
+## Draft v17 missions (scenario version 4)
+
+Scenario version 4 selects rules version 3. It keeps the version 3 flight
+model and deployment. The balance adds ten minutes of fighter ammunition
+and a 0.60 expected-loss factor and cap for the Zero against the Catalina.
+Stage the complete Library root alongside the matching Core release.
+Keep the `18dd66db` Library root in the catalog for scenario version 3 rooms.
+
 ## Chart and release order
 
 `map.json` is the game source for the chart. The projection places the approximate geographic
