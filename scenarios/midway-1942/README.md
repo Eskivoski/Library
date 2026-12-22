@@ -1,6 +1,8 @@
 # Midway 1942 · Edition 1 (M42-E01)
 
-The active definition for [Core](https://github.com/Eskivoski/Core) is scenario version 4 with rules version 3. It combines the original [pilot data](https://github.com/Eskivoski/scenarios/tree/af72f4a953b284ba62aefb8256557878aa8bd0e6/midway-1942) with the reviewed deployment, flight and mission changes from [Draft v17](Midway-Draft-v.17.html). `scenario.json` identifies the scenario and its ruleset, supported modes, map, objectives, deployment and balance.
+[Master 5.4.1](https://github.com/Eskivoski/Core/tree/main/docs/master) · [Pinned documentation](https://github.com/Eskivoski/Core/tree/master-v5.4.1/docs/master) · [Playtest](https://github.com/Eskivoski/Core/blob/main/docs/master/PLAYTEST.md)
+
+The active definition for [Core](https://github.com/Eskivoski/Core) is scenario version 4 with rules version 3. It combines the original pilot data with the reviewed deployment, flight and mission changes from [Draft v17](Midway-Draft-v.17.html). `scenario.json` identifies the scenario and its ruleset, supported modes, map, objectives, deployment and balance.
 
 - `map.json` contains map dimensions, its anchor, the deployment zones and the optional public chart.
 - `objectives.json` declares the time limits and airfield victory target.
@@ -13,7 +15,7 @@ For maintenance, distinguish a **type ID** such as `ww2-pacific.e13a`, a **runti
 
 [Offline cartography prototype](cartography/README.md)
 
-## Draft v17 deployment and flight (scenario version 3)
+## Earlier deployment and flight changes carried into Edition 1 (scenario version 3)
 
 The full AI and PvP roster contains 57 air groups and 558 aircraft. Scenario,
 deployment, type and instance IDs are stable. Scenario version 3 selects
@@ -28,13 +30,13 @@ draft, and the optional `qualifier` is the draft's detachment marker.
 The existing `historical` fields continue to supply counter labels.
 Core loads the roster names as deployment data.
 
-Stage this release as a complete Library root for Midway. Retain the
+For historical scenario version 3, stage the matching complete Library root. Retain the
 `fbe7ebab` root for version 2 (Draft v17 roster with rules version 1), the
 `8d3f8dc0` root for version 1 saves and `db385da` for unversioned IC 004 saves,
 plus any other distinct definitions still in use. Verify all required
 definitions in the private scenario catalog before switching its active root.
 
-## Draft v17 missions (scenario version 4)
+## Active Edition 1 missions (scenario version 4)
 
 Scenario version 4 selects rules version 3. It keeps the version 3 flight
 model and deployment. The balance adds ten minutes of fighter ammunition

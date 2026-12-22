@@ -1,11 +1,15 @@
 # Game Library
 
-Reusable game content for [Core](https://github.com/Eskivoski/Core), the [scenario repository](https://github.com/Eskivoski/scenarios), and [Website](https://github.com/Eskivoski/Website).
+[Master 5.4.1](https://github.com/Eskivoski/Core/tree/main/docs/master) · [Pinned documentation](https://github.com/Eskivoski/Core/tree/master-v5.4.1/docs/master) · [Playtest](https://github.com/Eskivoski/Core/blob/main/docs/master/PLAYTEST.md)
+
+Reusable game content for [Core](https://github.com/Eskivoski/Core) and [Website](https://github.com/Eskivoski/Website).
 
 - [Units](units/) — naval, air, land, and common unit definitions with their silhouettes.
 - [Scenarios](scenarios/) — scenario catalogue and scenario-specific reference material.
 
-## Aircraft transfer and recovery
+## Historical pilot notes on aircraft transfer and recovery
+
+For current behavior, use the [Edition 1 scenario](scenarios/midway-1942/) and the [verified baseline](https://github.com/Eskivoski/Core/blob/main/docs/master/BASELINE.md). The following observations concern an earlier pilot.
 
 A transfer sends an air group to a different base. An eligible destination is friendly, operational, compatible with the aircraft, within fuel range, and has room for the group. The intercept calculation accounts for moving ships.
 
