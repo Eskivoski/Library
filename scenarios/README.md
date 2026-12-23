@@ -59,8 +59,9 @@ file uses `schemaVersion: 1` and a `scenarioId` matching the scenario manifest.
 }
 ```
 
-[Midway](midway-1942/map-representation.json) uses naval counters and air
-icons at all nine levels. Fixed installations keep their own map symbols.
+[Midway](midway-1942/map-representation.json) uses icons for ships and aircraft
+at all nine zoom levels. Overlapping ships retain their group count and
+member picker. The information panel keeps its unit counters. Fixed installations keep their own map symbols.
 Contact markers with limited intelligence keep their existing presentation.
 
 The file controls map presentation in play and replay. Visual profiles
