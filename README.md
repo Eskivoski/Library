@@ -1,6 +1,6 @@
 # Game Library
 
-[Master 5.7](https://github.com/Eskivoski/Core/tree/main/docs/master) · [Pinned documentation](https://github.com/Eskivoski/Core/tree/master-v5.7/docs/master) · [Playtest](https://github.com/Eskivoski/Core/blob/main/docs/master/PLAYTEST.md)
+[Master 5.6](https://github.com/Eskivoski/Core/tree/main/docs/master) · [Pinned documentation](https://github.com/Eskivoski/Core/tree/master-v5.6/docs/master) · [Playtest](https://github.com/Eskivoski/Core/blob/main/docs/master/PLAYTEST.md)
 
 Reusable game content for [Core](https://github.com/Eskivoski/Core) and [Website](https://github.com/Eskivoski/Website).
 
