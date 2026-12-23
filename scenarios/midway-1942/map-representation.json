@@ -3,7 +3,7 @@
   "scenarioId": "midway-1942",
   "families": {
     "air": [{ "from": 1, "through": 9, "mode": "icon" }],
-    "naval": [{ "from": 1, "through": 9, "mode": "counter" }],
+    "naval": [{ "from": 1, "through": 9, "mode": "icon" }],
     "land": [{ "from": 1, "through": 9, "mode": "icon" }]
   }
 }
