@@ -1,6 +1,10 @@
 {
   "schemaVersion": 1,
   "id": "midway-1942.balance",
+  "contactMemoryMinutes": {
+    "air": 30,
+    "naval": 30
+  },
   "aircraft": {
     "ww2-pacific.zero": {
       "defense": 0.18,
