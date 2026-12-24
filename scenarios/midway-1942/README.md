@@ -1,6 +1,6 @@
 # Midway 1942 · Edition 1 (M42-E01)
 
-[Master 5.6](https://github.com/Eskivoski/Core/tree/main/docs/master) · [Pinned documentation](https://github.com/Eskivoski/Core/tree/master-v5.6/docs/master) · [Playtest](https://github.com/Eskivoski/Core/blob/main/docs/master/PLAYTEST.md)
+[Master 5.6.3](https://github.com/Eskivoski/Core/tree/main/docs/master) · [Pinned documentation](https://github.com/Eskivoski/Core/tree/master-v5.6.3/docs/master) · [Playtest](https://github.com/Eskivoski/Core/blob/main/docs/master/PLAYTEST.md)
 
 The active definition for [Core](https://github.com/Eskivoski/Core) is scenario version 4 with rules version 3. It combines the original pilot data with the reviewed deployment, flight and mission changes from [Draft v17](Midway-Draft-v.17.html). `scenario.json` identifies the scenario and its ruleset, supported modes, map, objectives, deployment and balance.
 
@@ -8,6 +8,7 @@ The active definition for [Core](https://github.com/Eskivoski/Core) is scenario 
 - `objectives.json` declares the time limits and airfield victory target.
 - `deployment/units.json` references the unit types by their stable Library IDs and identifies each unit in the initial setup.
 - `deployment/balance.json` holds scenario combat and operational parameters.
+  `contactMemoryMinutes.air` and `contactMemoryMinutes.naval` set the lifetime of aircraft and ship sightings in simulated minutes. Each accepts a positive integer and defaults to 30. A radar or visual fix restarts the clock for that contact. At the deadline the map and contact list drop the lost track. Earlier reports and replay frames remain available. Confirmed losses retain their separate status. Changing an effective lifetime creates a different simulation definition. Keep the previous definition available for existing saves.
 
 For maintenance, distinguish a **type ID** such as `ww2-pacific.e13a`, a **runtime instance ID** such as `tone-e13a-2` and its **qualified content ID** `midway-1942.instance.tone-e13a-2`. Keep runtime IDs stable for existing saves. For a scenario-specific unit override, use `unitOverrides` in the deployment keyed by type ID. Allowed overrides in the pilot are speed, sea and air sighting ranges, fuel and service time. A supplied scenario value takes precedence over the unit definition and omitted fields retain their Library value. Combat coefficients belong in the balance file.
 
