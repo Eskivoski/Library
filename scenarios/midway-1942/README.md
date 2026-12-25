@@ -1,8 +1,17 @@
-# Midway 1942 · Edition 1 (M42-E01)
+# Midway 1942 · Edition 2 development (M42-E02)
+
+This branch requires the matching Core phase 2 changes. Scenario 5 with rules 4 is a development definition. Do not deploy it or use its temporary room fingerprints as release baselines.
+
+- The chart keeps its geographic origin and local atoll outlines. The play area is 385 × 280 NM with Midway at (192.5, 140). Both deployment sectors span 91–161 NM. Full and demo starting ranges and the delayed Tone search are already scaled. The engine scales only generated route distances.
+- Full AI and PvP share 57 groups with 254 Japanese and 312 US aircraft. Each of the two strike SBD groups carries 13 on Enterprise and Hornet, 14 on Yorktown. Scout counts and demo counts remain unchanged. Demo has 23 groups and 210 aircraft.
+- Flight performance, deck capacity, combat, and victory conditions still use Edition 1 values at this stage. Long routes can exceed current aircraft endurance until the flight migration.
+- Keep the [Edition 1 Library root](https://github.com/Eskivoski/Library/tree/c0cb026538b1a98df7b2f97f14c5c42c451cce0c) for existing rooms. Historical notes below describe that release.
+
+## Edition 1 reference
 
 [Master 5.6.3](https://github.com/Eskivoski/Core/tree/main/docs/master) · [Pinned documentation](https://github.com/Eskivoski/Core/tree/master-v5.6.3/docs/master) · [Playtest](https://github.com/Eskivoski/Core/blob/main/docs/master/PLAYTEST.md)
 
-The active definition for [Core](https://github.com/Eskivoski/Core) is scenario version 4 with rules version 3. It combines the original pilot data with the reviewed deployment, flight and mission changes from [Draft v17](Midway-Draft-v.17.html). `scenario.json` identifies the scenario and its ruleset, supported modes, map, objectives, deployment and balance.
+The Edition 1 definition for [Core](https://github.com/Eskivoski/Core) is scenario version 4 with rules version 3. It combines the original pilot data with the reviewed deployment, flight and mission changes from [Draft v17](Midway-Draft-v.17.html). `scenario.json` identifies the scenario and its ruleset, supported modes, map, objectives, deployment and balance.
 
 - `map.json` contains map dimensions, its anchor, the deployment zones and the optional public chart.
 - `objectives.json` declares the time limits and airfield victory target.
@@ -37,7 +46,7 @@ For historical scenario version 3, stage the matching complete Library root. Ret
 plus any other distinct definitions still in use. Verify all required
 definitions in the private scenario catalog before switching its active root.
 
-## Active Edition 1 missions (scenario version 4)
+## Edition 1 missions (scenario version 4)
 
 Scenario version 4 selects rules version 3. It keeps the version 3 flight
 model and deployment. The balance adds ten minutes of fighter ammunition
