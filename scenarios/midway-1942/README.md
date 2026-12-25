@@ -1,7 +1,9 @@
 # Midway 1942 · Edition 2 development (M42-E02)
 
-This branch requires the matching Core phase 6 changes. Scenario 5 with rules 4 is a development definition. Do not deploy it or use its temporary room fingerprints as release baselines.
+This branch requires the matching Core phase 7 changes. Scenario 5 with rules 4 is a development definition. Do not deploy it or use its temporary room fingerprints as release baselines.
 
+- In the lobby and saved-room switcher, scenario 5 with rules 4 identifies Edition 2. The Website phase 7 companion also displays this identity in My Games. The active catalog is unchanged.
+- The coordinated strike review shows the aircraft total and lowest projected recovery margin. The optional two-tone alarm uses the player's visible contacts and starts disabled. Contact cards use the reported time and symbol. Audio is synthesized in the browser. The interface reuses existing counter artwork, HTML and scripts, so no additional runtime files or scenario data are required.
 - The chart keeps its geographic origin and local atoll outlines. The play area is 385 × 280 NM with Midway at (192.5, 140). Both deployment sectors span 91–161 NM. Full and demo starting ranges and the delayed Tone search are already scaled. The engine scales only generated route distances.
 - Full AI and PvP share 57 groups with 254 Japanese and 312 US aircraft. Each of the two strike SBD groups carries 13 on Enterprise and Hornet, 14 on Yorktown. Scout counts and demo counts remain unchanged. Demo has 23 groups and 210 aircraft.
 - Flight profiles in deployment/balance.json are keyed by aircraft type ID. Under rules 4 these override shared type speed and endurance for this scenario only. Cruise and maximum speeds are in knots. Full fuel is the equivalent range in nautical miles at medium altitude and cruise power. Low, medium and high altitude cost 1.10, 1.00 and 0.90 units per mile. Fast power and combat multiply cost by 1.15. A fast climb uses 90% of maximum speed. The return reserve remains five minutes at the expected recovery rate.
