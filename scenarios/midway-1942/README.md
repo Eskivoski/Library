@@ -2,6 +2,23 @@
 
 This branch requires the matching Core phase 7 changes. Scenario 5 with rules 4 is a development definition. Do not deploy it or use its temporary room fingerprints as release baselines.
 
+## Phase 8 paired observations
+
+Core's `scripts/midway-edition-sample.cjs` ran seeds 1642, 1942 and 2026 with one passive seat and one computer seat. First contact is the first air or ship detection report in simulated minutes. Strikes are group reports summed over three runs, not aircraft counts. Wins are for the computer side.
+
+| Mode and computer side | First contact E01 / E02 | Strikes E01 / E02 | Wins E01 / E02 |
+|---|---:|---:|---:|
+| Demo Japan | 18.5 / 23.75 | 36 / 24 | 0 / 3 |
+| Demo US | 27 / 34.75 | 12 / 13 | 3 / 3 |
+| Full Japan | 26 / 31.75 | 56 / 55 | 3 / 0 |
+| Full US | 38.75 / 53.25 | 36 / 53 | 3 / 3 |
+
+In the full Japanese runs, Midway first became unavailable at 299.5, 80.25 and 80.25 minutes in E01. In E02 it stayed available in the first run and first closed at minute 416 in the other two. The US computer sank Soryu in all three full E02 runs. Across the E02 runs the US computer logged 36 diversions, compared with zero in E01. Neither computer side reported fuel losses in either edition.
+
+Keep the current coefficients pending controlled comparisons of map scale, roster and reserve policy. Check the causes of the diversions, aircraft reaching targets, deck availability and end scoring with active opponents. These observations cannot establish balance.
+
+## Scenario notes
+
 - In the lobby and saved-room switcher, scenario 5 with rules 4 identifies Edition 2. The Website phase 7 companion also displays this identity in My Games. The active catalog is unchanged.
 - The coordinated strike review shows the aircraft total and lowest projected recovery margin. The optional two-tone alarm uses the player's visible contacts and starts disabled. Contact cards use the reported time and symbol. Audio is synthesized in the browser. The interface reuses existing counter artwork, HTML and scripts, so no additional runtime files or scenario data are required.
 - The chart keeps its geographic origin and local atoll outlines. The play area is 385 × 280 NM with Midway at (192.5, 140). Both deployment sectors span 91–161 NM. Full and demo starting ranges and the delayed Tone search are already scaled. The engine scales only generated route distances.
