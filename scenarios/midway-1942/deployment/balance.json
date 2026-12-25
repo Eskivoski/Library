@@ -5,6 +5,7 @@
     "air": 30,
     "naval": 30
   },
+  "coordinatedStrike": { "waitMinutes": 5 },
   "flightProfiles": {
     "ww2-pacific.avenger": {
       "cruiseKnots": 113,
