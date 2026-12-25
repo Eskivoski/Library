@@ -1,10 +1,11 @@
 # Midway 1942 · Edition 2 development (M42-E02)
 
-This branch requires the matching Core phase 2 changes. Scenario 5 with rules 4 is a development definition. Do not deploy it or use its temporary room fingerprints as release baselines.
+This branch requires the matching Core phase 3 changes. Scenario 5 with rules 4 is a development definition. Do not deploy it or use its temporary room fingerprints as release baselines.
 
 - The chart keeps its geographic origin and local atoll outlines. The play area is 385 × 280 NM with Midway at (192.5, 140). Both deployment sectors span 91–161 NM. Full and demo starting ranges and the delayed Tone search are already scaled. The engine scales only generated route distances.
 - Full AI and PvP share 57 groups with 254 Japanese and 312 US aircraft. Each of the two strike SBD groups carries 13 on Enterprise and Hornet, 14 on Yorktown. Scout counts and demo counts remain unchanged. Demo has 23 groups and 210 aircraft.
-- Flight performance, deck capacity, combat, and victory conditions still use Edition 1 values at this stage. Long routes can exceed current aircraft endurance until the flight migration.
+- Flight profiles in deployment/balance.json are keyed by aircraft type ID. Under rules 4 these override shared type speed and endurance for this scenario only. Cruise and maximum speeds are in knots. Full fuel is the equivalent range in nautical miles at medium altitude and cruise power. Low, medium and high altitude cost 1.10, 1.00 and 0.90 units per mile. Fast power and combat multiply cost by 1.15. A fast climb uses 90% of maximum speed. The return reserve remains five minutes at the expected recovery rate.
+- Keep the matching Core and Library revisions together. Phase 2 experimental rooms have a different definition. Deck capacity and victory conditions still use Edition 1 values.
 - Keep the [Edition 1 Library root](https://github.com/Eskivoski/Library/tree/c0cb026538b1a98df7b2f97f14c5c42c451cce0c) for existing rooms. Historical notes below describe that release.
 
 ## Edition 1 reference

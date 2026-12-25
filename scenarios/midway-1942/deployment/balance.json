@@ -5,6 +5,88 @@
     "air": 30,
     "naval": 30
   },
+  "flightProfiles": {
+    "ww2-pacific.avenger": {
+      "cruiseKnots": 113,
+      "maxKnots": 180,
+      "fuelNm": 475
+    },
+    "ww2-pacific.buffalo": {
+      "cruiseKnots": 119,
+      "maxKnots": 191,
+      "fuelNm": 300
+    },
+    "ww2-pacific.d4y": {
+      "cruiseKnots": 145,
+      "maxKnots": 233,
+      "fuelNm": 640
+    },
+    "ww2-pacific.e13a": {
+      "cruiseKnots": 108,
+      "maxKnots": 173,
+      "fuelNm": 640
+    },
+    "ww2-pacific.fortress": {
+      "cruiseKnots": 136,
+      "maxKnots": 218,
+      "fuelNm": 880
+    },
+    "ww2-pacific.kate-scout": {
+      "cruiseKnots": 117,
+      "maxKnots": 188,
+      "fuelNm": 550
+    },
+    "ww2-pacific.kate": {
+      "cruiseKnots": 108,
+      "maxKnots": 173,
+      "fuelNm": 430
+    },
+    "ww2-pacific.marauder": {
+      "cruiseKnots": 136,
+      "maxKnots": 218,
+      "fuelNm": 600
+    },
+    "ww2-pacific.pby": {
+      "cruiseKnots": 98,
+      "maxKnots": 158,
+      "fuelNm": 700
+    },
+    "ww2-pacific.sbd-scout": {
+      "cruiseKnots": 117,
+      "maxKnots": 188,
+      "fuelNm": 480
+    },
+    "ww2-pacific.sbd": {
+      "cruiseKnots": 113,
+      "maxKnots": 180,
+      "fuelNm": 400
+    },
+    "ww2-pacific.tbd": {
+      "cruiseKnots": 98,
+      "maxKnots": 158,
+      "fuelNm": 350
+    },
+    "ww2-pacific.val": {
+      "cruiseKnots": 113,
+      "maxKnots": 180,
+      "fuelNm": 400
+    },
+    "ww2-pacific.vindicator": {
+      "cruiseKnots": 101,
+      "maxKnots": 162,
+      "fuelNm": 330
+    },
+    "ww2-pacific.wildcat": {
+      "cruiseKnots": 127,
+      "maxKnots": 203,
+      "fuelNm": 380
+    },
+    "ww2-pacific.zero": {
+      "cruiseKnots": 141,
+      "maxKnots": 225,
+      "fuelNm": 560
+    }
+  },
   "aircraft": {
     "ww2-pacific.zero": {
       "defense": 0.18,
