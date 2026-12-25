@@ -157,14 +157,15 @@
   "surface": {
     "initialHull": 100,
     "initialDeck": 100,
+    "carrierCapacityUnit": "aircraft",
     "carrierCapacity": {
-      "akagi": 8,
-      "kaga": 9,
-      "soryu": 8,
-      "hiryu": 7,
-      "enterprise": 8,
-      "hornet": 8,
-      "yorktown": 8
+      "akagi": 72,
+      "kaga": 84,
+      "soryu": 70,
+      "hiryu": 70,
+      "enterprise": 81,
+      "hornet": 81,
+      "yorktown": 81
     },
     "shipVisualRange": 6,
     "cruiserVisualRange": 10,
