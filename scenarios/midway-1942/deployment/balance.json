@@ -5,6 +5,17 @@
     "air": 30,
     "naval": 30
   },
+  "japaneseAI": {
+    "openingMinutes": 8,
+    "openingGroupLimit": 6,
+    "navalReportMinutes": 16,
+    "midwayStrikeByOrigin": {
+      "akagi": "val",
+      "kaga": "val",
+      "soryu": "kate",
+      "hiryu": "kate"
+    }
+  },
   "coordinatedStrike": { "waitMinutes": 5 },
   "flightProfiles": {
     "ww2-pacific.avenger": {
