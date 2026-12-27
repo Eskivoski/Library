@@ -86,6 +86,78 @@
       "use": "source-only",
       "sha256": "1060d8da039488996900a6da4b5eff5a4ff39f2a753b23331dec9dfcb8751a5b"
     },
+    "scenarios/midway-1942/v07/assets/avenger.jpg": {
+      "use": "midway-runtime",
+      "sha256": "e6ad0a15df92767c27446eb6fa610bbe5634338e751aa0e51a975f8f746d4bb4"
+    },
+    "scenarios/midway-1942/v07/assets/buffalo.jpg": {
+      "use": "midway-runtime",
+      "sha256": "96d19f26e42f02e1ec2c011f8282f9823c3803212cb439b5c8c4c70af1b00cdc"
+    },
+    "scenarios/midway-1942/v07/assets/d4y.jpg": {
+      "use": "midway-runtime",
+      "sha256": "254b05fb0572ce02523fd76e1911ea98235aa091c0397e3c7a9eb9091df1a823"
+    },
+    "scenarios/midway-1942/v07/assets/detection.wav": {
+      "use": "midway-runtime",
+      "sha256": "b6cb29c9e29da04777ddbc28df7fa2ada66026b98d8ad23c6f727e4fec881cd5"
+    },
+    "scenarios/midway-1942/v07/assets/e13a.jpg": {
+      "use": "midway-runtime",
+      "sha256": "f468e3e342ef51b39be99372e82a62e860a402414de2bd97c875b0689fbd10da"
+    },
+    "scenarios/midway-1942/v07/assets/flag-jp.svg": {
+      "use": "midway-runtime",
+      "sha256": "a18a81389447a900d1149e57d955f5d59a48fa35ff577cacc3c4d81db8434979"
+    },
+    "scenarios/midway-1942/v07/assets/flag-us.svg": {
+      "use": "midway-runtime",
+      "sha256": "190ec4dc47241c432f40aa66590f0654f7a9a8ee116face32f77ffbb6a0b6392"
+    },
+    "scenarios/midway-1942/v07/assets/fortress.jpg": {
+      "use": "midway-runtime",
+      "sha256": "ea8836423094bee160c95c971b14274ea7198dbbe4a74a0db1f58e745d8c8d37"
+    },
+    "scenarios/midway-1942/v07/assets/kate.jpg": {
+      "use": "midway-runtime",
+      "sha256": "e33dba85902740a7474b1d295653e93ca3783b6f4d45ecd7230fcac28dd33935"
+    },
+    "scenarios/midway-1942/v07/assets/manifest.json": {
+      "use": "midway-runtime",
+      "sha256": "8dd410dc10ba4657a9d813fd8a8af38238cec79a851a1bfedb425fb39600f6e6"
+    },
+    "scenarios/midway-1942/v07/assets/marauder.jpg": {
+      "use": "midway-runtime",
+      "sha256": "ce6b25544dd003be2ececb9af9c772cd43548063000aebf59fe05a93881d77fc"
+    },
+    "scenarios/midway-1942/v07/assets/pby.jpg": {
+      "use": "midway-runtime",
+      "sha256": "3f994cdf2d70d8de1346d2cddb7d983346cde8ccef6bcb0e1c527a605c40252e"
+    },
+    "scenarios/midway-1942/v07/assets/sbd.jpg": {
+      "use": "midway-runtime",
+      "sha256": "9f47ec29d782db0ba4b88e76a02956b711110c04cd1ca201084dd0be7b287d62"
+    },
+    "scenarios/midway-1942/v07/assets/tbd.jpg": {
+      "use": "midway-runtime",
+      "sha256": "c9ca18617c6917f496c60924adea92d0a369940827fda9bf6869f73f6758b837"
+    },
+    "scenarios/midway-1942/v07/assets/val.jpg": {
+      "use": "midway-runtime",
+      "sha256": "a9bc472139ad96a5af595982f27f83c7365c66446647bd430c973626f95d468d"
+    },
+    "scenarios/midway-1942/v07/assets/vindicator.jpg": {
+      "use": "midway-runtime",
+      "sha256": "7b4a39cc88ab432a88cc36cb44aec6448217bfcc54aebfb14c2d6819a5dba4ae"
+    },
+    "scenarios/midway-1942/v07/assets/wildcat.jpg": {
+      "use": "midway-runtime",
+      "sha256": "fe483d6c76fa47644f769fb44bbe1bad50728e45135e444e75bf09cfc1c5cc61"
+    },
+    "scenarios/midway-1942/v07/assets/zero.jpg": {
+      "use": "midway-runtime",
+      "sha256": "1f0dcf54b74605902a1dfda31775523f69c05a36e613bd5913f0de6bd65f6601"
+    },
     "scenarios/midway-1942/v07/deployment/units.json": {
       "use": "source-only",
       "sha256": "3d057795d0713129114719fcbe60df35533a6f9e4c6d55e6490a874c619bba3f"
