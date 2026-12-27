@@ -1,0 +1,256 @@
+{
+  "schemaVersion": 1,
+  "id": "midway-1942.balance-v07-profiles",
+  "flightProfiles": {
+    "ww2-pacific.avenger": {
+      "alias": "avenger",
+      "cruiseKnots": 113,
+      "maxKnots": 180,
+      "fuelNm": 475,
+      "serviceMinutes": 45,
+      "seaDetectionNm": 8,
+      "airDetectionNm": 4,
+      "role": "torpedo-bomber",
+      "scout": false,
+      "defense": 0.31,
+      "damage": {
+        "strike": 0.13
+      }
+    },
+    "ww2-pacific.buffalo": {
+      "alias": "buffalo",
+      "cruiseKnots": 119,
+      "maxKnots": 191,
+      "fuelNm": 300,
+      "serviceMinutes": 27,
+      "seaDetectionNm": 7,
+      "airDetectionNm": 4,
+      "role": "fighter",
+      "scout": false,
+      "defense": 0.22,
+      "damage": {
+        "fighter": 0.75
+      }
+    },
+    "ww2-pacific.d4y": {
+      "alias": "d4y",
+      "cruiseKnots": 145,
+      "maxKnots": 233,
+      "fuelNm": 640,
+      "serviceMinutes": 28,
+      "seaDetectionNm": 12,
+      "airDetectionNm": 5,
+      "role": "reconnaissance",
+      "scout": true,
+      "defense": 0.12,
+      "damage": {}
+    },
+    "ww2-pacific.e13a": {
+      "alias": "e13a",
+      "cruiseKnots": 108,
+      "maxKnots": 173,
+      "fuelNm": 640,
+      "serviceMinutes": 35,
+      "seaDetectionNm": 13,
+      "airDetectionNm": 5,
+      "role": "reconnaissance-seaplane",
+      "scout": true,
+      "defense": 0.1,
+      "damage": {}
+    },
+    "ww2-pacific.fortress": {
+      "alias": "fortress",
+      "cruiseKnots": 136,
+      "maxKnots": 218,
+      "fuelNm": 880,
+      "serviceMinutes": 55,
+      "seaDetectionNm": 9,
+      "airDetectionNm": 5,
+      "role": "level-bomber",
+      "scout": false,
+      "defense": 0.8,
+      "damage": {
+        "strike": 0.045
+      }
+    },
+    "ww2-pacific.kate": {
+      "alias": "kate",
+      "cruiseKnots": 108,
+      "maxKnots": 173,
+      "fuelNm": 430,
+      "serviceMinutes": 45,
+      "seaDetectionNm": 8,
+      "airDetectionNm": 4,
+      "role": "torpedo-bomber",
+      "scout": false,
+      "defense": 0.13,
+      "damage": {
+        "strike": 0.17,
+        "land": 0.18
+      }
+    },
+    "ww2-pacific.kate-scout": {
+      "alias": "kateScout",
+      "cruiseKnots": 117,
+      "maxKnots": 188,
+      "fuelNm": 550,
+      "serviceMinutes": 25,
+      "seaDetectionNm": 10,
+      "airDetectionNm": 5,
+      "role": "reconnaissance",
+      "scout": true,
+      "defense": 0.13,
+      "damage": {
+        "strike": 0.17,
+        "land": 0.18
+      }
+    },
+    "ww2-pacific.marauder": {
+      "alias": "marauder",
+      "cruiseKnots": 136,
+      "maxKnots": 218,
+      "fuelNm": 600,
+      "serviceMinutes": 50,
+      "seaDetectionNm": 8,
+      "airDetectionNm": 5,
+      "role": "torpedo-bomber",
+      "scout": false,
+      "defense": 0.53,
+      "damage": {
+        "strike": 0.1
+      }
+    },
+    "ww2-pacific.pby": {
+      "alias": "pby",
+      "cruiseKnots": 98,
+      "maxKnots": 158,
+      "fuelNm": 700,
+      "serviceMinutes": 35,
+      "seaDetectionNm": 15,
+      "airDetectionNm": 6,
+      "role": "reconnaissance",
+      "scout": true,
+      "defense": 0.07,
+      "damage": {}
+    },
+    "ww2-pacific.sbd": {
+      "alias": "sbd",
+      "cruiseKnots": 113,
+      "maxKnots": 180,
+      "fuelNm": 400,
+      "serviceMinutes": 40,
+      "seaDetectionNm": 8,
+      "airDetectionNm": 4,
+      "role": "dive-bomber",
+      "scout": false,
+      "defense": 0.29,
+      "damage": {
+        "strike": 0.23,
+        "land": 0.2
+      }
+    },
+    "ww2-pacific.sbd-scout": {
+      "alias": "sbdScout",
+      "cruiseKnots": 117,
+      "maxKnots": 188,
+      "fuelNm": 480,
+      "serviceMinutes": 25,
+      "seaDetectionNm": 10,
+      "airDetectionNm": 5,
+      "role": "reconnaissance",
+      "scout": true,
+      "defense": 0.26,
+      "damage": {
+        "strike": 0.23
+      }
+    },
+    "ww2-pacific.tbd": {
+      "alias": "tbd",
+      "cruiseKnots": 98,
+      "maxKnots": 158,
+      "fuelNm": 350,
+      "serviceMinutes": 45,
+      "seaDetectionNm": 8,
+      "airDetectionNm": 4,
+      "role": "torpedo-bomber",
+      "scout": false,
+      "defense": 0.09,
+      "damage": {
+        "strike": 0.08
+      }
+    },
+    "ww2-pacific.val": {
+      "alias": "val",
+      "cruiseKnots": 113,
+      "maxKnots": 180,
+      "fuelNm": 400,
+      "serviceMinutes": 40,
+      "seaDetectionNm": 8,
+      "airDetectionNm": 4,
+      "role": "dive-bomber",
+      "scout": false,
+      "defense": 0.16,
+      "damage": {
+        "strike": 0.19,
+        "land": 0.23
+      }
+    },
+    "ww2-pacific.vindicator": {
+      "alias": "vindicator",
+      "cruiseKnots": 101,
+      "maxKnots": 162,
+      "fuelNm": 330,
+      "serviceMinutes": 42,
+      "seaDetectionNm": 7,
+      "airDetectionNm": 4,
+      "role": "dive-bomber",
+      "scout": false,
+      "defense": 0.13,
+      "damage": {
+        "strike": 0.11
+      }
+    },
+    "ww2-pacific.wildcat": {
+      "alias": "wildcat",
+      "cruiseKnots": 127,
+      "maxKnots": 203,
+      "fuelNm": 380,
+      "serviceMinutes": 25,
+      "seaDetectionNm": 8,
+      "airDetectionNm": 5,
+      "role": "fighter",
+      "scout": false,
+      "defense": 0.28,
+      "damage": {
+        "fighter": 1.05
+      }
+    },
+    "ww2-pacific.zero": {
+      "alias": "zero",
+      "cruiseKnots": 141,
+      "maxKnots": 225,
+      "fuelNm": 560,
+      "serviceMinutes": 25,
+      "seaDetectionNm": 8,
+      "airDetectionNm": 5,
+      "role": "fighter",
+      "scout": false,
+      "defense": 0.18,
+      "damage": {
+        "fighter": 1.3
+      }
+    }
+  },
+  "deckCapacity": {
+    "unit": "aircraft",
+    "byCarrierId": {
+      "enterprise": 81,
+      "hornet": 81,
+      "yorktown": 81,
+      "akagi": 72,
+      "kaga": 84,
+      "soryu": 70,
+      "hiryu": 70
+    }
+  }
+}
