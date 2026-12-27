@@ -2,6 +2,7 @@
   "schemaVersion": 1,
   "id": "ww2-pacific.sbd",
   "key": "sbd",
+  "colors": {"face": "#123353", "ink": "#fffaf0", "map": "#10417b", "panel": "#87c2ff"},
   "kind": "aircraft",
   "label": "SBD Dauntless",
   "shortLabel": "Dauntless",

@@ -2,6 +2,7 @@
   "schemaVersion": 1,
   "id": "ww2-pacific.zero",
   "key": "zero",
+  "colors": {"face": "#872e21", "ink": "#ffe5ba", "map": "#216340", "panel": "#9bd5a8"},
   "kind": "aircraft",
   "label": "A6M2 Zero",
   "shortLabel": "Zero",

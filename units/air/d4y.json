@@ -2,6 +2,7 @@
   "schemaVersion": 1,
   "id": "ww2-pacific.d4y",
   "key": "d4y",
+  "colors": {"face": "#872e21", "ink": "#ffe5ba", "map": "#216340", "panel": "#9bd5a8"},
   "kind": "aircraft",
   "label": "D4Y1-C",
   "shortLabel": "D4Y1-C",

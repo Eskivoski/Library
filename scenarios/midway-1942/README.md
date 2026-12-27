@@ -4,6 +4,8 @@
 
 The active definition for [Core](https://github.com/Eskivoski/Core) is scenario version 4 with rules version 3. It combines the original pilot data with the reviewed deployment, flight and mission changes from [Draft v17](Midway-Draft-v.17.html). `scenario.json` identifies the scenario and its ruleset, supported modes, map, objectives, deployment and balance.
 
+[Scenario colors](colors.json) supply the UI, chart, contrast mode, canvas effects and public contact colors. Edit [each model](../../units/README.md) to change its counter, map and panel colors.
+
 - `map.json` contains map dimensions, its anchor, the deployment zones and the optional public chart.
 - `objectives.json` declares the time limits and airfield victory target.
 - `deployment/units.json` references the unit types by their stable Library IDs and identifies each unit in the initial setup.

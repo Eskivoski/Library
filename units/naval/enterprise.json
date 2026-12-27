@@ -2,6 +2,7 @@
   "schemaVersion": 1,
   "id": "ww2-pacific.enterprise",
   "key": "enterprise",
+  "colors": {"face": "#fffaf0", "ink": "#123353", "map": "#10417b", "panel": "#87c2ff"},
   "kind": "carrier",
   "label": "Enterprise",
   "silhouette": "units/naval/silhouettes/enterprise.svg",

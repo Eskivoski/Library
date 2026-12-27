@@ -11,7 +11,13 @@ Unit definitions declare a stable library ID, a runtime key, a unit type, and a 
 
 Each category keeps its artwork in `silhouettes/`. Deployments in `scenarios/` select these units by ID through `typeId`.
 
-[`visual-profiles.json`](visual-profiles.json) defines reusable counter colors. It is a separate catalog at the root of `units/`. Each historical affiliation selects a default profile. A scenario entry may override that default with an explicit `historical.profileId`. A profile supplies the face and ink colors. The silhouette still comes from the entry's unit type.
+Each model owns its `colors` object. `face` and `ink` are the counter background and printing. Midway also uses `map` for icons and individual routes, `panel` for the roster and guide, and optional `mapContrast` for the high-contrast map. Use six-digit hexadecimal colors. Edit the model once to update all of its deployments, including detached flights.
+
+[`visual-profiles.json`](visual-profiles.json) version 2 retains the affiliation-to-ID mapping for saved games. It contains no colors. An explicit `historical.profileId` selects a reference model for the counter face and ink. Otherwise each piece uses its own model, even when several models share a profile ID. The silhouette, map and panel stay with the deployed type.
+
+Each playable scenario owns a sibling `colors.json`. [Midway](../scenarios/midway-1942/colors.json) defines the UI, canvas, standard and high-contrast chart, and public contact symbols. [Battle of Britain](../scenarios/battle-of-britain-1940/colors.json) defines normal and high-contrast UI and map colors. Keep `scenarioId` aligned with the manifest when copying a scenario. The two files use schema version 1.
+
+Pair these files with a Core that supports version 2 of the profile index. The migration preserves both published fingerprints. Future changes to resolved counter face or ink affect the saved definition. Changes to map, panel and scenario palettes are presentation only.
 
 An entry's optional `historical` object records its `affiliation`, short `designation` and, for surface units with a documented formation, `formation`. These fields describe the entry at deployment. The game supplies a flight's current assignment and preserves its origin separately. Each entry keeps its existing scenario and type IDs and its own instance ID even when several entries use the same designation or profile.
 

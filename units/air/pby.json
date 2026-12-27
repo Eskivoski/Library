@@ -2,6 +2,7 @@
   "schemaVersion": 1,
   "id": "ww2-pacific.pby",
   "key": "pby",
+  "colors": {"face": "#123353", "ink": "#fffaf0", "map": "#10417b", "panel": "#87c2ff"},
   "kind": "aircraft",
   "label": "PBY Catalina",
   "shortLabel": "Catalina",
