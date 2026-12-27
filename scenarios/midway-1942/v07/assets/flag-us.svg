@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24.7 13">
+<defs>
+<path id="midway-flag-star" fill="#fff" d="M0-.37 .087-.12 .352-.114 .141.046 .218.3 0 .151 -.218.3 -.141.046 -.352-.114 -.087-.12Z"/>
+</defs>
+<path fill="#fff" d="M0 0h24.7v13H0z"/>
+<path fill="none" stroke="#b22234" d="M0 .5h24.7M0 2.5h24.7M0 4.5h24.7M0 6.5h24.7M0 8.5h24.7M0 10.5h24.7M0 12.5h24.7"/>
+<path fill="#3c3b6e" d="M0 0h9.88v7H0z"/>
+<use href="#midway-flag-star" x="1.10" y="1.08"/>
+<use href="#midway-flag-star" x="2.20" y="1.08"/>
+<use href="#midway-flag-star" x="3.30" y="1.08"/>
+<use href="#midway-flag-star" x="4.40" y="1.08"/>
+<use href="#midway-flag-star" x="5.50" y="1.08"/>
+<use href="#midway-flag-star" x="6.60" y="1.08"/>
+<use href="#midway-flag-star" x="7.70" y="1.08"/>
+<use href="#midway-flag-star" x="8.80" y="1.08"/>
+<use href="#midway-flag-star" x="1.10" y="2.16"/>
+<use href="#midway-flag-star" x="2.20" y="2.16"/>
+<use href="#midway-flag-star" x="3.30" y="2.16"/>
+<use href="#midway-flag-star" x="4.40" y="2.16"/>
+<use href="#midway-flag-star" x="5.50" y="2.16"/>
+<use href="#midway-flag-star" x="6.60" y="2.16"/>
+<use href="#midway-flag-star" x="7.70" y="2.16"/>
+<use href="#midway-flag-star" x="8.80" y="2.16"/>
+<use href="#midway-flag-star" x="1.10" y="3.24"/>
+<use href="#midway-flag-star" x="2.20" y="3.24"/>
+<use href="#midway-flag-star" x="3.30" y="3.24"/>
+<use href="#midway-flag-star" x="4.40" y="3.24"/>
+<use href="#midway-flag-star" x="5.50" y="3.24"/>
+<use href="#midway-flag-star" x="6.60" y="3.24"/>
+<use href="#midway-flag-star" x="7.70" y="3.24"/>
+<use href="#midway-flag-star" x="8.80" y="3.24"/>
+<use href="#midway-flag-star" x="1.10" y="4.32"/>
+<use href="#midway-flag-star" x="2.20" y="4.32"/>
+<use href="#midway-flag-star" x="3.30" y="4.32"/>
+<use href="#midway-flag-star" x="4.40" y="4.32"/>
+<use href="#midway-flag-star" x="5.50" y="4.32"/>
+<use href="#midway-flag-star" x="6.60" y="4.32"/>
+<use href="#midway-flag-star" x="7.70" y="4.32"/>
+<use href="#midway-flag-star" x="8.80" y="4.32"/>
+<use href="#midway-flag-star" x="1.10" y="5.40"/>
+<use href="#midway-flag-star" x="2.20" y="5.40"/>
+<use href="#midway-flag-star" x="3.30" y="5.40"/>
+<use href="#midway-flag-star" x="4.40" y="5.40"/>
+<use href="#midway-flag-star" x="5.50" y="5.40"/>
+<use href="#midway-flag-star" x="6.60" y="5.40"/>
+<use href="#midway-flag-star" x="7.70" y="5.40"/>
+<use href="#midway-flag-star" x="8.80" y="5.40"/>
+<use href="#midway-flag-star" x="1.10" y="6.48"/>
+<use href="#midway-flag-star" x="2.20" y="6.48"/>
+<use href="#midway-flag-star" x="3.30" y="6.48"/>
+<use href="#midway-flag-star" x="4.40" y="6.48"/>
+<use href="#midway-flag-star" x="5.50" y="6.48"/>
+<use href="#midway-flag-star" x="6.60" y="6.48"/>
+<use href="#midway-flag-star" x="7.70" y="6.48"/>
+<use href="#midway-flag-star" x="8.80" y="6.48"/>
+</svg>
