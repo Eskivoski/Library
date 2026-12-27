@@ -4,7 +4,7 @@
 
 The active definition for [Core](https://github.com/Eskivoski/Core) is scenario version 4 with rules version 3. It combines the original pilot data with the reviewed deployment, flight and mission changes from [Draft v17](Midway-Draft-v.17.html). `scenario.json` identifies the scenario and its ruleset, supported modes, map, objectives, deployment and balance.
 
-[Scenario colors](colors.json) supply the UI, chart, contrast mode, canvas effects and public contact colors. Edit [each model](../../units/README.md) to change its counter, map and panel colors.
+[Scenario colors](colors.json) supply the chart, UI, and public contact colors. The Midway Dec 27 v.08 counter palettes are applied when displaying Midway units. Individual model colors remain the fallback for older scenario packs. See the [approved Midway v.08 palette](https://github.com/Eskivoski/Coordination/blob/main/Scenarios/Midway-v08-palette.md).
 
 - `map.json` contains map dimensions, its anchor, the deployment zones and the optional public chart.
 - `objectives.json` declares the time limits and airfield victory target.
