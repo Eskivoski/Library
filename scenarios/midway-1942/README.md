@@ -18,6 +18,24 @@ For maintenance, distinguish a **type ID** such as `ww2-pacific.e13a`, a **runti
 
 [Offline cartography prototype](cartography/README.md)
 
+## Release inputs
+
+[Content inventory](content-inventory.json) lists Library-owned files under
+this scenario and `units/`, with SHA-256 digests of the raw Git blobs.
+It identifies Midway runtime resources, other scenario resources and
+source-only references. The full pilot export keeps all three. The dedicated
+Midway runtime builder checks that the scenario and deployment resolve exactly
+the Midway inventory before copying files. The pilot manifest records the
+digest of the inventory itself.
+
+The [v.06 standalone](Midway%20Dec%2027%20v.06.html), earlier drafts and
+offline cartography tool belong to the source archive. The
+[v.07 standalone](https://github.com/Eskivoski/Coordination/blob/main/Midway%20Dec%2027%20v.07.html)
+and [v.08 palette reference](https://github.com/Eskivoski/Coordination/blob/main/Scenarios/Midway%20Dec%2027%20v.08.html)
+are maintained in Coordination. Runtime palette, symbols and derived
+inset art are listed individually. Update the inventory when a listed Git
+blob changes or when adding or removing a resource from either directory.
+
 ## Earlier deployment and flight changes carried into Edition 1 (scenario version 3)
 
 The full AI and PvP roster contains 57 air groups and 558 aircraft. Scenario,

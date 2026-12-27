@@ -1,0 +1,346 @@
+{
+  "schema": 1,
+  "owner": "Eskivoski/Library",
+  "files": {
+    "scenarios/midway-1942/Midway Dec 27 v.06.html": {
+      "use": "source-only",
+      "sha256": "016435721fa182b93c407fc61e75d2870295d5b38ca5b684a4d651f8eb6f0705"
+    },
+    "scenarios/midway-1942/Midway-Draft-v.15.html": {
+      "use": "source-only",
+      "sha256": "8b81dbdf6c1efaaa6fb217fd04f0c4f8acf403dbccc83087e7a04304a6789ead"
+    },
+    "scenarios/midway-1942/Midway-Draft-v.16.html": {
+      "use": "source-only",
+      "sha256": "555c2d91b1bdcad220ea68a022077a1f1dcb17689c18e886427ad3e65e9141ff"
+    },
+    "scenarios/midway-1942/Midway-Draft-v.17.html": {
+      "use": "source-only",
+      "sha256": "afb18e9248d555e3bef6b37fe619fe98ba15403ac70f06e7f25cd676601b5ff1"
+    },
+    "scenarios/midway-1942/Midway-Escala-385mn-y-Operaciones-Aeronavales-v05.html": {
+      "use": "source-only",
+      "sha256": "2d5cf78053f4ea7a4e870dc3f75afb820accf997eb533063251ec6dabf5830ad"
+    },
+    "scenarios/midway-1942/README.md": {
+      "use": "source-only",
+      "sha256": "0af2f6937622a634bc1b4bc024d27ac0b9ba3d455e9c506ad971dae1e5292de7"
+    },
+    "scenarios/midway-1942/cartography/README.md": {
+      "use": "source-only",
+      "sha256": "2876bcfe70de64d347bea58f4bd235b7c921443771e0777c702144c7917e7f20"
+    },
+    "scenarios/midway-1942/cartography/geo.js": {
+      "use": "source-only",
+      "sha256": "8faddf0d04729a0dc26be7ef82e7833559d21ad5e56c6198590ed97e4355d259"
+    },
+    "scenarios/midway-1942/cartography/index.html": {
+      "use": "source-only",
+      "sha256": "214db7795db4576cbce6abd7fae8973b860f1d32cff4374bebcd3c536f4116b7"
+    },
+    "scenarios/midway-1942/colors.json": {
+      "use": "midway-runtime",
+      "sha256": "8ea92a15fb83bf63eb928e30661bac540f2fa456e79b75c5b149c0fd1a321286"
+    },
+    "scenarios/midway-1942/deployment/balance.json": {
+      "use": "midway-runtime",
+      "sha256": "983d0a662eabf96c2783f2cdddcd9548cc14e685950a7d4e63038e5dfecf180c"
+    },
+    "scenarios/midway-1942/deployment/roles.json": {
+      "use": "midway-runtime",
+      "sha256": "930c1925bdfdf0c380bc72ed7445289f444e43e239d2ea85296a86f87350ea90"
+    },
+    "scenarios/midway-1942/deployment/units.json": {
+      "use": "midway-runtime",
+      "sha256": "3eb831df5d09252eccc6cd625759fbcb75673c2fa2b939539dd19eec9b05521f"
+    },
+    "scenarios/midway-1942/historical-inset.json": {
+      "use": "midway-runtime",
+      "sha256": "52a45dc569592b577eae51f650269dc3a0171644ab73fe71a92803aab8109d7a"
+    },
+    "scenarios/midway-1942/historical-inset.svg": {
+      "use": "midway-runtime",
+      "sha256": "6fa9393684728db9b65ec878843dd50178721474335ba6d5a53969b4dbe84733"
+    },
+    "scenarios/midway-1942/map-representation.json": {
+      "use": "midway-runtime",
+      "sha256": "e8a492a28576dd15dc843e082709e6bc37840322a3d60d3ba4f40c744ad2d5e0"
+    },
+    "scenarios/midway-1942/map.json": {
+      "use": "midway-runtime",
+      "sha256": "3c9755b6fbb07ff3e4e619d015a463f5449489c3db4c7d7da9c0819b1a084a11"
+    },
+    "scenarios/midway-1942/objectives.json": {
+      "use": "midway-runtime",
+      "sha256": "d7d60df550c403681d4a5135ccfc2fec4db27c231e8e7e4626715166ad244294"
+    },
+    "scenarios/midway-1942/scenario.json": {
+      "use": "midway-runtime",
+      "sha256": "18f7f4a8cea77969fd3e3dd5a08d7a6d4bb0d73b4f261b006b68f4c6124e1541"
+    },
+    "scenarios/midway-1942/units.md": {
+      "use": "source-only",
+      "sha256": "1060d8da039488996900a6da4b5eff5a4ff39f2a753b23331dec9dfcb8751a5b"
+    },
+    "units/README.md": {
+      "use": "source-only",
+      "sha256": "cb10901b0412b1124d3a59aaab085a9637caebc8d50e348196770deaadd87421"
+    },
+    "units/air/README.md": {
+      "use": "source-only",
+      "sha256": "fd5f2b44fd86b441a0f04c9f0d655400e65c7baa3bf12e1fb2121cc0366882af"
+    },
+    "units/air/avenger.json": {
+      "use": "midway-runtime",
+      "sha256": "0d227b20db288a629af400c87a629b08e8566febddb9b1356606ce3a62283b2a"
+    },
+    "units/air/buffalo.json": {
+      "use": "midway-runtime",
+      "sha256": "8644ab9857777fe7086411ba22a0bec63e48ef6fa9536402d5f35de5636634f9"
+    },
+    "units/air/d4y.json": {
+      "use": "midway-runtime",
+      "sha256": "99dfa9b2f93240e8cb4dc60ce1f267ac10f6041a6828d76570e63488529d450d"
+    },
+    "units/air/do17.json": {
+      "use": "other-runtime",
+      "sha256": "8886b69a4c56aab270d8dcadd413c4ad95b752f62306f9111f2291bfc1035bd2"
+    },
+    "units/air/e13a.json": {
+      "use": "midway-runtime",
+      "sha256": "929d3042659fa0f3b5e113499092f651152d1c888bdee438c5a7a3d9d631db5d"
+    },
+    "units/air/fortress.json": {
+      "use": "midway-runtime",
+      "sha256": "1c9583f857aae3ca54b8faa8b20bb517d094ffcf155d7c9bdf504b5b888df8bc"
+    },
+    "units/air/hurricane.json": {
+      "use": "other-runtime",
+      "sha256": "64277ba8b69f267b31082f9227c5e45c24d94d539e4bd9f8f5830e99106d9299"
+    },
+    "units/air/kate-scout.json": {
+      "use": "midway-runtime",
+      "sha256": "9d8f58f6806295922dcb6dbd6e98e6c85f4055cad52e4682a39565f9e16ff8f3"
+    },
+    "units/air/kate.json": {
+      "use": "midway-runtime",
+      "sha256": "1c3f0134ee1800416e3b32add41ddb1957c1789fb48504d1fb20ec3839cea80e"
+    },
+    "units/air/marauder.json": {
+      "use": "midway-runtime",
+      "sha256": "ae950a742b5955ce1bf56ab3510721f891d63ff03d771cfe8b3edfedad130e16"
+    },
+    "units/air/pby.json": {
+      "use": "midway-runtime",
+      "sha256": "9f7b229241a7ba33d7737606d0fdc85d38e69f0e86d9beff3c431ecbeaeb61a9"
+    },
+    "units/air/sbd-scout.json": {
+      "use": "midway-runtime",
+      "sha256": "5ae13a6bc11fed8f08b23e1ca2c0d59f6961f7fcb4444cdddb46789779227419"
+    },
+    "units/air/sbd.json": {
+      "use": "midway-runtime",
+      "sha256": "aaddf559efce61a6c46418be0e5ce52784efab2cdef3168e60b22e77aa02c181"
+    },
+    "units/air/silhouettes/avenger.svg": {
+      "use": "midway-runtime",
+      "sha256": "fcde54eace3779be2257f5a074c9328991e480d24d32b056fb8530049fa0616d"
+    },
+    "units/air/silhouettes/buffalo.svg": {
+      "use": "midway-runtime",
+      "sha256": "4e37b82095870de27be0e6063e24a19b7902086bd492aca9e02a8f2353cca047"
+    },
+    "units/air/silhouettes/d4y.svg": {
+      "use": "midway-runtime",
+      "sha256": "5d5239ad3f91132d0a197ca77af26ccd0cb6f044157324ee94747f6891ca6683"
+    },
+    "units/air/silhouettes/do17.svg": {
+      "use": "other-runtime",
+      "sha256": "ffffd847971a841df66d4fc31c050982d19564654d1ba902f7f0f172d5996184"
+    },
+    "units/air/silhouettes/e13a.svg": {
+      "use": "midway-runtime",
+      "sha256": "138ca121b730cdfaacea652a8a6c0d87da41f0daad447cb12075861413b7a1f8"
+    },
+    "units/air/silhouettes/fortress.svg": {
+      "use": "midway-runtime",
+      "sha256": "086f6a71ad48f0fcc9cdeb85bc07f3a012c7e5b55d2a12a64dac0cd4c85afda3"
+    },
+    "units/air/silhouettes/hurricane.svg": {
+      "use": "other-runtime",
+      "sha256": "d1bb65f3b52d0e40a7b8d62c88f492d52949d662a37fa682233e00332e899dc7"
+    },
+    "units/air/silhouettes/kate-scout.svg": {
+      "use": "midway-runtime",
+      "sha256": "f8182cdd5744f25916d1adbfd6111f4e94511e112e4c3e2a3a673004d2d7c44e"
+    },
+    "units/air/silhouettes/kate.svg": {
+      "use": "midway-runtime",
+      "sha256": "51372c23316de155cec686f03328fd1b39a19f81de3d4805738461c77b29bd13"
+    },
+    "units/air/silhouettes/marauder.svg": {
+      "use": "midway-runtime",
+      "sha256": "042b146a8e3dcc1c4dfe4e6ff55e3fab48b54b3e3210662d875888486bacc221"
+    },
+    "units/air/silhouettes/pby.svg": {
+      "use": "midway-runtime",
+      "sha256": "d4e8f781df5ac633d33f20724e01978be18a5a1a8699ba15cdc6755858fa016a"
+    },
+    "units/air/silhouettes/sbd-scout.svg": {
+      "use": "midway-runtime",
+      "sha256": "32664b8d297cebf5eb3c1f7c4253ad698dedd026a540ccd33a0771414224a6d3"
+    },
+    "units/air/silhouettes/sbd.svg": {
+      "use": "midway-runtime",
+      "sha256": "824da8b4ef21c18e06992719aafb9882002a2223de2951cfd0d09d9e81c2d9f2"
+    },
+    "units/air/silhouettes/tbd.svg": {
+      "use": "midway-runtime",
+      "sha256": "df2901043a635ae70eda31d99415a465cb97b7c80cfcde5b63bd9fc3886df17e"
+    },
+    "units/air/silhouettes/val.svg": {
+      "use": "midway-runtime",
+      "sha256": "2f49568d089c01b100ef4164fd1c08c33730fb7dc805d1a8b7b17c723ddcf061"
+    },
+    "units/air/silhouettes/vindicator.svg": {
+      "use": "midway-runtime",
+      "sha256": "288a1b3c37ace91b408db5cf088531854e81129589ffebc7ce590a496c401a4a"
+    },
+    "units/air/silhouettes/wildcat.svg": {
+      "use": "midway-runtime",
+      "sha256": "747d4021b0328bd2844f642a8d47f7a25c7934a1dd117f962fe6719a893cf11e"
+    },
+    "units/air/silhouettes/zero.svg": {
+      "use": "midway-runtime",
+      "sha256": "8248d9efad210676c48db5a007e059f1f2471fb4ce762a9f399d3532474eae61"
+    },
+    "units/air/tbd.json": {
+      "use": "midway-runtime",
+      "sha256": "1d80189d860264c6ed84d52ec9fccdca6d34f64d012936d88c7d271c8e9b7997"
+    },
+    "units/air/val.json": {
+      "use": "midway-runtime",
+      "sha256": "fda9b3b2262b3af6cac99182777f9531f4d09e7cf3aa5563e70ab7232a220a4f"
+    },
+    "units/air/vindicator.json": {
+      "use": "midway-runtime",
+      "sha256": "772ab17ab0b8f457c861b0f4246de4e08142164cdc9637430fc91b4212c237ca"
+    },
+    "units/air/wildcat.json": {
+      "use": "midway-runtime",
+      "sha256": "bc80b5d841a53704b2d56dd3434ca72026d75eddacbe09dad02671e450cf18a3"
+    },
+    "units/air/zero.json": {
+      "use": "midway-runtime",
+      "sha256": "17c24ef400585025abeeecaf66042265cb279f17d6f7487117fbae568c4a7997"
+    },
+    "units/common/README.md": {
+      "use": "source-only",
+      "sha256": "e9de84e005506573ddd8d5a609ea7a48d8ce86df562f1b2f7b33854f200129d9"
+    },
+    "units/land/README.md": {
+      "use": "source-only",
+      "sha256": "f386c17e81bc3628952b8930ac753ffbac5e326397e6b029d097c1f11a136f03"
+    },
+    "units/land/midway.json": {
+      "use": "midway-runtime",
+      "sha256": "e172af41949b21c2c40a68cd4bb7244cb48e9e8c1d032a92ea991742ca2d13d9"
+    },
+    "units/land/silhouettes/island.svg": {
+      "use": "midway-runtime",
+      "sha256": "357c5c27120adf390c1cf2c9c3d52a61e38331295263e6e999b87fa606bd6d34"
+    },
+    "units/naval-visual-priorities.json": {
+      "use": "midway-runtime",
+      "sha256": "d1df27c220f1cc7050a86d8eeb325b44f8ad4c6d2d1cae6e2c0400ba3c6b8143"
+    },
+    "units/naval/README.md": {
+      "use": "source-only",
+      "sha256": "6d80e578d6067f94123f4b74afe474b766ca8f414053c90df833831b91ca5c81"
+    },
+    "units/naval/akagi.json": {
+      "use": "midway-runtime",
+      "sha256": "51c973092b87308be61dbe63351c685c62789cd2682224569ca58fa1d8c7b2fc"
+    },
+    "units/naval/chikuma.json": {
+      "use": "midway-runtime",
+      "sha256": "6184b9df479aedefccbea050810da3acdae684c8943cfcdf622aaa9c1e740c26"
+    },
+    "units/naval/enterprise.json": {
+      "use": "midway-runtime",
+      "sha256": "8158f83fd0a15b23ba2cebba178638cccb4ca81dcddb867e86454922c9fc790c"
+    },
+    "units/naval/hiryu.json": {
+      "use": "midway-runtime",
+      "sha256": "155652da91a1c4ff2176fb2ea7737c8eecfb67778a37f994d7ab3b7c20e4a1b5"
+    },
+    "units/naval/hornet.json": {
+      "use": "midway-runtime",
+      "sha256": "e520d5255151773eade6afa3cb7c05cd6a2f1db890ecc452d8bf5ec4c860abee"
+    },
+    "units/naval/kaga.json": {
+      "use": "midway-runtime",
+      "sha256": "18c75f8a14672e3a45faec95a585eea649f3e5eeb66057c4673edc2ea98818b0"
+    },
+    "units/naval/silhouettes/akagi.svg": {
+      "use": "midway-runtime",
+      "sha256": "e13efc0756cbae1e2d169c94661ace7ccbdff32f95b7b526ccaf0f71dbdacf37"
+    },
+    "units/naval/silhouettes/carrier.svg": {
+      "use": "midway-runtime",
+      "sha256": "dc38c80b0f766daceb9494d92169baf7677e1d259ffdae346f346d0018e9d849"
+    },
+    "units/naval/silhouettes/chikuma.svg": {
+      "use": "midway-runtime",
+      "sha256": "cb333d6c6da9d0b615decdd34faaa952f21b43b4a479b0b5e8b16081a2d5ea8a"
+    },
+    "units/naval/silhouettes/enterprise.svg": {
+      "use": "midway-runtime",
+      "sha256": "f9858b38e5a4d90f7f5b1f28578cb85e13e6f761dbc277c045d89aff5f83771e"
+    },
+    "units/naval/silhouettes/hiryu.svg": {
+      "use": "midway-runtime",
+      "sha256": "82e92f281d32484534ef83fbfb5fdc8cc44f0e53831683a0ad372481531f12ac"
+    },
+    "units/naval/silhouettes/hornet.svg": {
+      "use": "midway-runtime",
+      "sha256": "c716720deb2a8bc1141016a201b7a931be87213ac516ce9870c74c71c33521ec"
+    },
+    "units/naval/silhouettes/kaga.svg": {
+      "use": "midway-runtime",
+      "sha256": "e6fe20af92b9d77c2d8e0d05c11377bdeff925474509f8e94a4d5c56646ab2c5"
+    },
+    "units/naval/silhouettes/soryu.svg": {
+      "use": "midway-runtime",
+      "sha256": "89c816c06ee67f9cdb0fb00d22807bb47c5c98fdb76dc9821b6aa706267c2063"
+    },
+    "units/naval/silhouettes/tone.svg": {
+      "use": "midway-runtime",
+      "sha256": "fb417745b8e004bd5a7df3e5f9392560cd3b76b4808a4c89cf7f266d4fe2e8dd"
+    },
+    "units/naval/silhouettes/yorktown.svg": {
+      "use": "midway-runtime",
+      "sha256": "ccbe2e12a4a769fb2ccaaa3d47ffda02269e1dc488debc8b7a8f56164b3976b8"
+    },
+    "units/naval/soryu.json": {
+      "use": "midway-runtime",
+      "sha256": "273e3a79dfe1045f0834477d81af1257ad2bbe6a66458773c1ceecd4c1483127"
+    },
+    "units/naval/tone.json": {
+      "use": "midway-runtime",
+      "sha256": "719f61600fa8802ba57ecfbc6ca84f2208e83296e60909ea9545b69610407292"
+    },
+    "units/naval/yorktown.json": {
+      "use": "midway-runtime",
+      "sha256": "7919379f396a651d072a86c145a4841e2dbd6ab298752bbd7ebdb0a931f29058"
+    },
+    "units/roles.json": {
+      "use": "midway-runtime",
+      "sha256": "bae47bb584b06126b674dc0629506d62e5e2134308e48080c4052df274425eee"
+    },
+    "units/visual-profiles.json": {
+      "use": "midway-runtime",
+      "sha256": "dab8fcf339088e566e20c67d41d27ff65e26d5fc74e91851a6a78b63a846a0b1"
+    }
+  }
+}
