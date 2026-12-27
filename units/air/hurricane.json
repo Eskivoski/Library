@@ -2,6 +2,7 @@
   "schemaVersion": 1,
   "id": "ww2-europe.hurricane",
   "key": "hurricane",
+  "colors": {"face": "#183e5b", "ink": "#fff9e8"},
   "kind": "aircraft",
   "label": "Hurricane",
   "silhouette": "units/air/silhouettes/hurricane.svg",

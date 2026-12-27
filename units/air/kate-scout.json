@@ -2,6 +2,7 @@
   "schemaVersion": 1,
   "id": "ww2-pacific.kate-scout",
   "key": "kateScout",
+  "colors": {"face": "#872e21", "ink": "#ffe5ba", "map": "#216340", "panel": "#9bd5a8"},
   "kind": "aircraft",
   "label": "B5N Kate",
   "shortLabel": "Kate",

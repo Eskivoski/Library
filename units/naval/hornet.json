@@ -2,6 +2,7 @@
   "schemaVersion": 1,
   "id": "ww2-pacific.hornet",
   "key": "hornet",
+  "colors": {"face": "#fffaf0", "ink": "#123353", "map": "#10417b", "panel": "#87c2ff"},
   "kind": "carrier",
   "label": "Hornet",
   "silhouette": "units/naval/silhouettes/hornet.svg",

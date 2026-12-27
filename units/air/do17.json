@@ -2,6 +2,7 @@
   "schemaVersion": 1,
   "id": "ww2-europe.do17",
   "key": "do17",
+  "colors": {"face": "#f0d39a", "ink": "#272126"},
   "kind": "aircraft",
   "label": "Do 17",
   "silhouette": "units/air/silhouettes/do17.svg",

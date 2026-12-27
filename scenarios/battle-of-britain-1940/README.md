@@ -11,7 +11,7 @@ This local pilot takes one encounter from the first of two major daylight raids 
 
 The [RAF Museum account by curator Peter Devitt](https://www.rafmuseum.org.uk/blog/citizen-airman-2-ray-holmes/) connects both formations and aircraft types over London. It includes a contemporary diary and a reproduction of the squadron report. The [Royal Air Force squadron commemoration](https://www.raf.mod.uk/our-organisation/stations/raf-wittering/news/504-county-of-nottingham-squadron-remembers-war-hero/) independently places a 504 Squadron Hurricane and Dorniers over London on that date. It does not identify the German formation. The museum supplies that attribution.
 
-One counter stands for participants from each named formation. A squadron and a Geschwader differ in scale. The counters imply neither equal strength nor the presence of every member. The [deployment](deployment/units.json) keeps these names separate from the reusable aircraft types. The original, stylised paths and [counter colours](../../units/visual-profiles.json) distinguish the pieces at small sizes. They make no claim about period markings.
+One counter stands for participants from each named formation. A squadron and a Geschwader differ in scale. The counters imply neither equal strength nor the presence of every member. The [deployment](deployment/units.json) keeps these names separate from the reusable aircraft types. The original, stylised paths and [model colours](../../units/README.md) distinguish the pieces at small sizes. They make no claim about period markings. [Scenario colours](colors.json) control the chart and interface in both contrast modes.
 
 ## Reading the map
 

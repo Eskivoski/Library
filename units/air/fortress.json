@@ -2,6 +2,7 @@
   "schemaVersion": 1,
   "id": "ww2-pacific.fortress",
   "key": "fortress",
+  "colors": {"face": "#48532c", "ink": "#fffaf0", "map": "#10417b", "panel": "#87c2ff"},
   "kind": "aircraft",
   "label": "B-17 Flying Fortress",
   "shortLabel": "B-17",

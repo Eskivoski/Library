@@ -2,6 +2,7 @@
   "schemaVersion": 1,
   "id": "ww2-pacific.soryu",
   "key": "soryu",
+  "colors": {"face": "#ffe5ba", "ink": "#872e21", "map": "#216340", "panel": "#9bd5a8"},
   "kind": "carrier",
   "label": "Sōryū",
   "silhouette": "units/naval/silhouettes/soryu.svg",
