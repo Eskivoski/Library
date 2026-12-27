@@ -88,7 +88,7 @@
     },
     "scenarios/midway-1942/v07/deployment/units.json": {
       "use": "source-only",
-      "sha256": "df6cb5b9db075a770ea34225e9617eb90b806c069587f2e9c2de4cb81ac29af3"
+      "sha256": "3d057795d0713129114719fcbe60df35533a6f9e4c6d55e6490a874c619bba3f"
     },
     "scenarios/midway-1942/v07/map.json": {
       "use": "source-only",
