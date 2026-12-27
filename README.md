@@ -1,5 +1,7 @@
 # Game Library
 
+Use [Coordination](https://github.com/Eskivoski/Coordination) to ask questions, report bugs, and track development tasks.
+
 [Master 5.6.3](https://github.com/Eskivoski/Core/tree/main/docs/master) · [Pinned documentation](https://github.com/Eskivoski/Core/tree/master-v5.6.3/docs/master) · [Playtest](https://github.com/Eskivoski/Core/blob/main/docs/master/PLAYTEST.md)
 
 Reusable game content for [Core](https://github.com/Eskivoski/Core) and [Website](https://github.com/Eskivoski/Website).
