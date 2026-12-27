@@ -43,7 +43,7 @@
       "sha256": "8ea92a15fb83bf63eb928e30661bac540f2fa456e79b75c5b149c0fd1a321286"
     },
     "scenarios/midway-1942/deployment/balance-v07-profiles.json": {
-      "use": "midway-runtime",
+      "use": "source-only",
       "sha256": "67a7d4af687b3b4936aee10bb2e798aa8d9f37e3cf0a2c6f28b7cfac49ac62e8"
     },
     "scenarios/midway-1942/deployment/balance.json": {
