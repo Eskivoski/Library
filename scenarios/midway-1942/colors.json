@@ -66,7 +66,7 @@
     "countdown-bg": "#23373b"
   },
   "standard": {
-    "ocean": "#bddbea",
+    "ocean": "#c9e0ed",
     "grid": "rgba(54, 100, 125, .32)",
     "frame": "#8eaab7",
     "coordinate": "#365666",
@@ -139,8 +139,8 @@
     "airGrain": "#fff8df14",
     "surfaceGrain": "#fff8df28",
     "grainShadow": "#5d381816",
-    "neutralFace": "#eee6d4",
-    "printedInk": "#342c24",
+    "neutralFace": "#f2ecdc",
+    "printedInk": "#193446",
     "gloss": "#ffffff36",
     "glossClear": "#ffffff00",
     "glossShade": "#39230e46",
@@ -156,12 +156,26 @@
   },
   "contacts": {
     "us": {
-      "face": "#fffaf0",
-      "ink": "#123353"
+      "face": "#f2ecdc",
+      "ink": "#193446"
     },
     "jp": {
-      "face": "#ffe5ba",
-      "ink": "#872e21"
+      "face": "#f2ecdc",
+      "ink": "#193446"
+    }
+  },
+  "counterPalettes": {
+    "usAir": {
+      "face": "#102e48",
+      "ink": "#f0f5f2"
+    },
+    "jpAir": {
+      "face": "#123d38",
+      "ink": "#f0f5f2"
+    },
+    "surface": {
+      "face": "#f2ecdc",
+      "ink": "#193446"
     }
   }
 }
