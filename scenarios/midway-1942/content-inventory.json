@@ -82,6 +82,18 @@
       "use": "source-only",
       "sha256": "1060d8da039488996900a6da4b5eff5a4ff39f2a753b23331dec9dfcb8751a5b"
     },
+    "scenarios/midway-1942/v07/deployment/units.json": {
+      "use": "source-only",
+      "sha256": "df6cb5b9db075a770ea34225e9617eb90b806c069587f2e9c2de4cb81ac29af3"
+    },
+    "scenarios/midway-1942/v07/map.json": {
+      "use": "source-only",
+      "sha256": "d787a1651b3320aa4aa501633822966caefa1b14210a17b1148cfab7bd532c2a"
+    },
+    "scenarios/midway-1942/v07/scenario.json": {
+      "use": "source-only",
+      "sha256": "ff2fb771394e0ec135e376ee6d4f1940eab20dc79bf73efbb33903f937768198"
+    },
     "units/README.md": {
       "use": "source-only",
       "sha256": "cb10901b0412b1124d3a59aaab085a9637caebc8d50e348196770deaadd87421"
