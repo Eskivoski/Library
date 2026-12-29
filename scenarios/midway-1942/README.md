@@ -16,6 +16,21 @@ For maintenance, distinguish a **type ID** such as `ww2-pacific.e13a`, a **runti
 
 [Historical offline unit catalogue](units.md)
 
+## Offline balance observations
+
+[M07-26](https://github.com/Eskivoski/Coordination/issues/28) measures the isolated v.07 candidate (6/5). The [sampler](https://github.com/Eskivoski/Core/blob/3646d13e599d81933496ccdbb3168105d1d43f79/scripts/midway-edition-sample.cjs) uses seeds 1642, 7, 28, 13, 42, 371, 1942, 2026, 627 and 91. Each row below counts ten games per opponent. The script orders searches, patrols, interceptions, strikes and escorts from fixed bases using friendly information. Outcomes are wins, draws and losses from the computer side's perspective.
+
+| Mode | Computer | Passive opponent | Scripted opponent |
+| --- | --- | ---: | ---: |
+| Demo | Japan | 10 / 0 / 0 | 0 / 3 / 7 |
+| Demo | US | 10 / 0 / 0 | 10 / 0 / 0 |
+| Full | Japan | 7 / 1 / 2 | 1 / 1 / 8 |
+| Full | US | 10 / 0 / 0 | 0 / 0 / 10 |
+
+All 80 unmodified candidate games reached their time limit. In the full US computer sample, the Japanese script disabled Midway long enough to earn all 28 airfield points every time. The US computer lost 162 aircraft to fuel exhaustion in those ten games and none with Japan passive. The same script in the demo never closed Midway. These results depend on the opposing orders and roster. They cannot estimate human win rates.
+
+The [measurement record](https://github.com/Eskivoski/Coordination/blob/main/Scenarios/Midway-v07-26-balance.md) separates five single-factor controls, historical deck and target fire changes, and three differences from the standalone HTML. The 5/4 draft's three full Japanese losses reproduced against a passive opponent. On those seeds the candidate won twice and lost once. Review the outliers with people before drawing balance conclusions. The installed definition remains 4/3.
+
 [Offline cartography prototype](cartography/README.md)
 
 ## Release inputs
