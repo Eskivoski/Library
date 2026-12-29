@@ -24,7 +24,7 @@
     },
     "scenarios/midway-1942/README.md": {
       "use": "source-only",
-      "sha256": "0af2f6937622a634bc1b4bc024d27ac0b9ba3d455e9c506ad971dae1e5292de7"
+      "sha256": "72ed29e4e94426c2c41b959a82b6781cb23abc7df02f90b9d1af1eb8a05944aa"
     },
     "scenarios/midway-1942/cartography/README.md": {
       "use": "source-only",
